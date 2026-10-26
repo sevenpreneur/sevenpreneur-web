@@ -118,7 +118,7 @@ export default function HeaderSVP(props: HeaderSVPProps) {
                     />
                     <HeaderNavbarItemSVP
                       menuTitle="Corporate Training"
-                      menuUrl="/corporate-ai-training"
+                      menuUrl="https://biz.ailene.id"
                     />
                     <HeaderNavbarItemSVP
                       menuTitle="Insights"

@@ -156,7 +156,7 @@ export default function SidebarMobileSVP(props: SidebarMobileSVPProps) {
             <SidebarMenuItemMobileSVP
               menuName="Corporate Training"
               menuIcon={<Briefcase className="size-5" />}
-              menuURL="/corporate-ai-training"
+              menuURL="https://biz.ailene.id"
               onClick={props.onClose}
             />
             <hr className="border-t" />
