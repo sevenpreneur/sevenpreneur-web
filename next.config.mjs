@@ -21,6 +21,12 @@ const nextConfig = {
         hostname: "tskubmriuclmbcfmaiur.supabase.co",
         port: "",
       },
+      // Cloudflare CDN in front of Supabase Storage.
+      {
+        protocol: "https",
+        hostname: "cdn.sevenpreneur.com",
+        port: "",
+      },
     ],
   },
   // Force revalidation on the marketing domains so a cookie-dependent response never gets served stale.

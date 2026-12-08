@@ -8,36 +8,71 @@ interface GenerateCohortCertificateParams {
   cohortName: string;
 }
 
-async function fetchImageAsDataUrl(url: string): Promise<string> {
-  const response = await fetch(url);
+// JPEG at ~212 DPI keeps each PDF ~450 KB; jsPDF embeds PNGs as raw pixels (~25 MB).
+const CERTIFICATE_JPEG_QUALITY = 0.75;
+const CERTIFICATE_MAX_WIDTH = 2480;
+
+interface CertificateCanvas {
+  dataUrl: string;
+  width: number;
+  height: number;
+}
+
+let canvasPromise: Promise<CertificateCanvas> | null = null;
+
+async function loadCertificateCanvas(): Promise<CertificateCanvas> {
+  const response = await fetch(CERTIFICATE_CANVAS_URL);
   if (!response.ok) {
     throw new Error(`Failed to fetch certificate canvas: ${response.status}`);
   }
   const blob = await response.blob();
-  return new Promise((resolve, reject) => {
-    const reader = new FileReader();
-    reader.onload = () => resolve(reader.result as string);
-    reader.onerror = () => reject(reader.error);
-    reader.readAsDataURL(blob);
-  });
+  const objectUrl = URL.createObjectURL(blob);
+  try {
+    const img = await new Promise<HTMLImageElement>((resolve, reject) => {
+      const el = new Image();
+      el.onload = () => resolve(el);
+      el.onerror = () => reject(new Error("Failed to load certificate canvas"));
+      el.src = objectUrl;
+    });
+    const scale = Math.min(1, CERTIFICATE_MAX_WIDTH / img.naturalWidth);
+    const canvas = document.createElement("canvas");
+    canvas.width = Math.round(img.naturalWidth * scale);
+    canvas.height = Math.round(img.naturalHeight * scale);
+    const ctx = canvas.getContext("2d");
+    if (!ctx) throw new Error("Canvas 2D context is not available");
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = "high";
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    return {
+      dataUrl: canvas.toDataURL("image/jpeg", CERTIFICATE_JPEG_QUALITY),
+      width: canvas.width,
+      height: canvas.height,
+    };
+  } finally {
+    URL.revokeObjectURL(objectUrl);
+  }
 }
 
-function getImageDimensions(
-  dataUrl: string
-): Promise<{ width: number; height: number }> {
-  return new Promise((resolve, reject) => {
-    const img = new Image();
-    img.onload = () => resolve({ width: img.width, height: img.height });
-    img.onerror = () => reject(new Error("Failed to load certificate canvas"));
-    img.src = dataUrl;
-  });
+function getCertificateCanvas(): Promise<CertificateCanvas> {
+  if (!canvasPromise) {
+    canvasPromise = loadCertificateCanvas().catch((err) => {
+      canvasPromise = null;
+      throw err;
+    });
+  }
+  return canvasPromise;
 }
 
 export async function generateCohortCertificate(
   params: GenerateCohortCertificateParams
 ): Promise<Blob> {
-  const dataUrl = await fetchImageAsDataUrl(CERTIFICATE_CANVAS_URL);
-  const { width: imgW, height: imgH } = await getImageDimensions(dataUrl);
+  const {
+    dataUrl,
+    width: imgW,
+    height: imgH,
+  } = await getCertificateCanvas();
 
   // PDF size = A4 landscape width, height scaled to canvas aspect ratio
   const pageWidth = 297;
@@ -47,9 +82,10 @@ export async function generateCohortCertificate(
     orientation: "landscape",
     unit: "mm",
     format: [pageWidth, pageHeight],
+    compress: true,
   });
 
-  doc.addImage(dataUrl, "PNG", 0, 0, pageWidth, pageHeight);
+  doc.addImage(dataUrl, "JPEG", 0, 0, pageWidth, pageHeight);
 
   // Full name — centered above the name underline (around 50% vertical).
   doc.setFont("helvetica", "bold");
