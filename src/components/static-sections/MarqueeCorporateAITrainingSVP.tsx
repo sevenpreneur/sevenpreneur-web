@@ -3,23 +3,23 @@ import Image from "next/image";
 
 const logos = [
   {
-    src: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-claude.webp",
+    src: "https://cdn.sevenpreneur.com/logo-claude.webp",
     alt: "Claude",
   },
   {
-    src: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-chatgpt.webp",
+    src: "https://cdn.sevenpreneur.com/logo-chatgpt.webp",
     alt: "ChatGPT",
   },
   {
-    src: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-copilot.webp",
+    src: "https://cdn.sevenpreneur.com/logo-copilot.webp",
     alt: "Copilot",
   },
   {
-    src: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-gemini.webp",
+    src: "https://cdn.sevenpreneur.com/logo-gemini.webp",
     alt: "Gemini",
   },
   {
-    src: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-perplexity.webp",
+    src: "https://cdn.sevenpreneur.com/logo-perplexity.webp",
     alt: "Perplexity",
   },
 ];

@@ -342,7 +342,7 @@ export default function LearningDetailsCMS(props: LearningDetailsCMSProps) {
                       userRole="EDUCATOR"
                       userAvatar={
                         learningDetailsData.learning.speaker?.avatar ||
-                        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//default-avatar.svg.png"
+                        "https://cdn.sevenpreneur.com/default-avatar.svg.png"
                       }
                     />
                   </SectionContainerCMS>
@@ -402,7 +402,7 @@ export default function LearningDetailsCMS(props: LearningDetailsCMSProps) {
                                 <Image
                                   src={
                                     a.avatar ||
-                                    "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+                                    "https://cdn.sevenpreneur.com/default-avatar.svg.png"
                                   }
                                   alt={a.full_name}
                                   width={28}

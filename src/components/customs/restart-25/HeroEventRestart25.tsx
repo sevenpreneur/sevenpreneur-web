@@ -24,7 +24,7 @@ export default function HeroEventRestart25() {
             <Image
               className="flex max-w-[280px] lg:max-w-[472px] xl:max-w-[612px]"
               src={
-                "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//restart-logo.webp"
+                "https://cdn.sevenpreneur.com/restart-logo.webp"
               }
               alt="Logo RE:START"
               width={500}
@@ -37,7 +37,7 @@ export default function HeroEventRestart25() {
               <Image
                 className="flex max-w-[98px] lg:max-w-[168px]"
                 src={
-                  "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//logo-sevenpreneur-white-icon.webp"
+                  "https://cdn.sevenpreneur.com/logo-sevenpreneur-white-icon.webp"
                 }
                 alt="Logo Sevenpreneur White Icon"
                 width={500}
@@ -87,7 +87,7 @@ export default function HeroEventRestart25() {
       {/* --- All Speakers */}
       <Image
         className="all-speakers absolute flex max-w-[392px] bottom-[176px] left-1/2 -translate-x-1/2 z-30 lg:left-auto lg:-right-5 lg:translate-x-0 lg:max-w-[638px] lg:-bottom-5 xl:max-w-[856px] 2xl:right-[2vw]"
-        src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//speakers-restart-25.webp"
+        src="https://cdn.sevenpreneur.com/speakers-restart-25.webp"
         alt="Sevenpreneur Brand Representative"
         width={2440}
         height={2440}
@@ -115,7 +115,7 @@ export default function HeroEventRestart25() {
       <Image
         className="rainbow-effect absolute flex max-w-[288px] top-[280px] -right-32 z-10 lg:max-w-[420px] lg:-right-12 lg:top-36 xl:top-24"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//effect-rainbow.svg"
+          "https://cdn.sevenpreneur.com/effect-rainbow.svg"
         }
         alt="Rainbow Effect"
         width={500}
@@ -125,7 +125,7 @@ export default function HeroEventRestart25() {
       <Image
         className="neon-side-top-left absolute flex w-80 top-0 left-0 z-10 lg:w-[520px]"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//effect-side-neon.webp"
+          "https://cdn.sevenpreneur.com/effect-side-neon.webp"
         }
         alt="Effect Neon Side"
         width={200}
@@ -135,7 +135,7 @@ export default function HeroEventRestart25() {
       <Image
         className="neon-side-bottom-left absolute hidden bottom-0 left-0 scale-y-[-1] z-10 lg:flex lg:w-[520px]"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//effect-side-neon.webp"
+          "https://cdn.sevenpreneur.com/effect-side-neon.webp"
         }
         alt="Effect Neon Side"
         width={200}
@@ -145,7 +145,7 @@ export default function HeroEventRestart25() {
       <Image
         className="neon-side-top-right absolute flex w-80 top-0 right-0 scale-x-[-1] z-10 lg:w-[520px]"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//effect-side-neon.webp"
+          "https://cdn.sevenpreneur.com/effect-side-neon.webp"
         }
         alt="Effect Neon Side"
         width={200}
@@ -156,7 +156,7 @@ export default function HeroEventRestart25() {
       <Image
         className="glowing-arrow-left absolute flex max-w-[320px] -top-10 -left-[120px] mix-blend-plus-lighter opacity-80 lg:max-w-[478px] lg:-left-[98px]"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//glowing-restart-1.webp"
+          "https://cdn.sevenpreneur.com/glowing-restart-1.webp"
         }
         alt="Glowing Arrow"
         width={1000}
@@ -165,7 +165,7 @@ export default function HeroEventRestart25() {
       <Image
         className="glowing-arrow-left absolute flex max-w-[185px] top-32 -right-[60px] scale-x-[-1] mix-blend-plus-lighter opacity-60 lg:max-w-[302px] lg:top-0 lg:right-0 xl:-top-10"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//glowing-restart-1.webp"
+          "https://cdn.sevenpreneur.com/glowing-restart-1.webp"
         }
         alt="Glowing Arrow"
         width={1000}
@@ -175,7 +175,7 @@ export default function HeroEventRestart25() {
       <Image
         className="center-gradient absolute flex max-w-[500px] top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 lg:max-w-[1092px]"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//center-gradient.svg"
+          "https://cdn.sevenpreneur.com/center-gradient.svg"
         }
         alt="Center Gradient"
         width={1000}

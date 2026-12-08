@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     siteName: "Sevenpreneur",
     images: [
       {
-        url: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/meta-og-image-sevenpreneur-1.webp",
+        url: "https://cdn.sevenpreneur.com/meta-og-image-sevenpreneur-1.webp",
         width: 1200,
         height: 630,
       },
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     description:
       "Cek status pesanan dan riwayat pembayaran di halaman transaksi. Mudah, aman, dan transparan untuk semua pembelian",
     images:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/meta-og-image-sevenpreneur-1.webp",
+      "https://cdn.sevenpreneur.com/meta-og-image-sevenpreneur-1.webp",
   },
   robots: {
     index: false,

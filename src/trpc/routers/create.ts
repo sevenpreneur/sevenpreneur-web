@@ -6,6 +6,7 @@ import { createWA } from "./wa/create.wa";
 import { createEvent } from "./event/create.event";
 import { createLMS } from "./lms/create.lms";
 import { createPlaylist } from "./playlist/create.playlist";
+import { createStorage } from "./storage/create.storage";
 import { createTemplate } from "./templates/templates";
 import { createTransaction } from "./transaction/create.transaction";
 import { createUserData } from "./userdata/create.userdata";
@@ -37,6 +38,10 @@ export const createRouter = createTRPCRouter({
   playlist: createPlaylist.playlist,
   educatorPlaylist: createPlaylist.educatorPlaylist,
   video: createPlaylist.video,
+
+  // Storage-related //
+
+  uploadURL: createStorage.uploadURL,
 
   // Event-related //
 

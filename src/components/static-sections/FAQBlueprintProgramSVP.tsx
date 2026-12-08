@@ -112,7 +112,7 @@ export default function FAQBlueprintProgramSVP(
                 <Image
                   className="flex size-6"
                   src={
-                    "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/whatsapp-logo.svg"
+                    "https://cdn.sevenpreneur.com/whatsapp-logo.svg"
                   }
                   alt="Whatsapp Logo"
                   width={30}
@@ -124,7 +124,7 @@ export default function FAQBlueprintProgramSVP(
           <div className="customer-support-image flex w-full max-w-[340px] lg:max-w-[320px]">
             <Image
               src={
-                "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/talent-cs.webp"
+                "https://cdn.sevenpreneur.com/talent-cs.webp"
               }
               alt="Customer Support"
               width={400}
@@ -168,7 +168,7 @@ export default function FAQBlueprintProgramSVP(
             <Image
               className="flex size-6"
               src={
-                "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/whatsapp-logo.svg"
+                "https://cdn.sevenpreneur.com/whatsapp-logo.svg"
               }
               alt="Whatsapp Logo"
               width={30}
@@ -185,7 +185,7 @@ export default function FAQBlueprintProgramSVP(
       <Image
         className="maps absolute flex opacity-25 bottom-[275px] scale-150 z-10 sm:scale-100 lg:bottom-[200px]"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/hero-maps.webp"
+          "https://cdn.sevenpreneur.com/hero-maps.webp"
         }
         alt="Overlay Maps"
         width={1000}

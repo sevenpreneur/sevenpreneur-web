@@ -7,7 +7,7 @@ export default function OffersBlueprintProgramSVP() {
     {
       title: "Kurikulum bisnis terlengkap dengan Seven Framework+",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/offer-curiculum.webp",
+        "https://cdn.sevenpreneur.com/offer-curiculum.webp",
       benefits: [
         "Menentukan arah dan model bisnis yang tepat",
         "Strategi marketing & sales yang terbukti jalan",
@@ -17,7 +17,7 @@ export default function OffersBlueprintProgramSVP() {
     {
       title: "Coach dengan pengalaman bertahun-tahun di dunia bisnis.",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/offer-coach.webp",
+        "https://cdn.sevenpreneur.com/offer-coach.webp",
       benefits: [
         "Q&A bahas case bisnis kamu selama kelas",
         "Mentoring 1-on-1  sesuai kondisi bisnismu",
@@ -27,7 +27,7 @@ export default function OffersBlueprintProgramSVP() {
     {
       title: "AI business tools di setiap tahap bisnis",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/offer-ai.webp",
+        "https://cdn.sevenpreneur.com/offer-ai.webp",
       benefits: [
         "AI Tools untuk menentukan market, ide bisnis, pricing, dan validasi keputusan",
         "Virtual Coach AI untuk konsultasi strategi, diskusi, dan pengambilan keputusan bisnis",
@@ -37,7 +37,7 @@ export default function OffersBlueprintProgramSVP() {
     {
       title: "Dukungan pembelajaran terintegrasi melalui LMS",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/offer-lms.webp",
+        "https://cdn.sevenpreneur.com/offer-lms.webp",
       benefits: [
         "Materi terekam, tersimpan, dan dapat dipelajari kapan saja tanpa batas waktu",
         "Diskusi langsung atau sesi Q&A bersama coach",
@@ -110,16 +110,16 @@ export default function OffersBlueprintProgramSVP() {
               offerVariant="imageFirst"
               offerTitle="Live Class Blueprint Curiculum"
               offerDescription="7 sesi online interaktif membahas 7 Framework, dipandu oleh Professional Business Coach."
-              offerImage="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/benefit-1.webp"
+              offerImage="https://cdn.sevenpreneur.com/benefit-1.webp"
               offerIcon={
-                "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon-blueprint.svg"
+                "https://cdn.sevenpreneur.com/icon-blueprint.svg"
               }
             />
             <OfferItemBlueprintProgramSVP
               offerTitle="Lifetime Access"
               offerDescription="Materi tersimpan di Learning Management System, bisa diakses kapan saja"
               offerBackground="bg-primary"
-              offerIcon="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon-infinity.svg"
+              offerIcon="https://cdn.sevenpreneur.com/icon-infinity.svg"
             />
           </div>
           <div className="offer-list flex flex-col w-full gap-4 lg:grid lg:grid-cols-[300px_594px] lg:gap-6 lg:justify-center">
@@ -128,9 +128,9 @@ export default function OffersBlueprintProgramSVP() {
               offerVariant="imageFirst"
               offerTitle="Insightful Talks"
               offerDescription="Kesempatan belajar langsung dengan business expert dan CEO terkemuka."
-              offerImage="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/benefit-2.webp"
+              offerImage="https://cdn.sevenpreneur.com/benefit-2.webp"
               offerIcon={
-                "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon-sparks.svg"
+                "https://cdn.sevenpreneur.com/icon-sparks.svg"
               }
             />
             <OfferItemBlueprintProgramSVP
@@ -138,7 +138,7 @@ export default function OffersBlueprintProgramSVP() {
               offerTitle="Modul, Tools &  Framework"
               offerDescription="Praktis, aplikatif, dan bisa dipakai langsung di bisnismu"
               offerBackground="bg-[#CC446A]"
-              offerIcon="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon-tools.svg"
+              offerIcon="https://cdn.sevenpreneur.com/icon-tools.svg"
             />
           </div>
           <div className="offer-list flex flex-col w-full items-center gap-4 lg:grid lg:grid-cols-[594px_300px] lg:gap-6 lg:justify-center">
@@ -146,14 +146,14 @@ export default function OffersBlueprintProgramSVP() {
               offerVariant="imageFirst"
               offerTitle="Offline Session+ at Jakarta"
               offerDescription="Workshop strategi fundraising, investor secrets, dan konsultasi bisnis 1-on-1 dalam sesi eksklusif di Jakarta."
-              offerImage="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/benefit-3.webp"
+              offerImage="https://cdn.sevenpreneur.com/benefit-3.webp"
               isVip
             />
             <OfferItemBlueprintProgramSVP
               offerTitle="Intimate Dinner & Networking"
               offerDescription="Terhubung dan berbagi insight bersama para visionary business leaders."
               offerBackground="bg-[#3417E3]"
-              offerIcon="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon-networking.svg"
+              offerIcon="https://cdn.sevenpreneur.com/icon-networking.svg"
               isVip
             />
           </div> */}

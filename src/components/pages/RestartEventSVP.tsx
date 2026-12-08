@@ -34,8 +34,8 @@ export default function RestartEventSVP() {
       {/* <AppInterstitialBanner
         bannerTimeInterval={bannerTimeInterval}
         redirectUrl="https://vesta.halofans.id/event/v2/re-start"
-        interstitialImageMobile="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//insterstitial-dseven.webp"
-        interstitialImageDesktop="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//web-popup-dseven.webp"
+        interstitialImageMobile="https://cdn.sevenpreneur.com/insterstitial-dseven.webp"
+        interstitialImageDesktop="https://cdn.sevenpreneur.com/web-popup-dseven.webp"
       /> */}
     </div>
   );

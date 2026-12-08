@@ -58,7 +58,7 @@ export default function HeroHomeSVP() {
         {/* Image Mobile and > Desktop 2XL*/}
         <Image
           className="hero-image flex max-w-[360px] pb-16 lg:hidden 2xl:absolute 2xl:flex 2xl:right-0 2xl:max-w-[668px]"
-          src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/image-homepage.webp"
+          src="https://cdn.sevenpreneur.com/image-homepage.webp"
           alt="Sevenpreneur Activities"
           width={2440}
           height={2440}
@@ -69,7 +69,7 @@ export default function HeroHomeSVP() {
       {/* Image Desktop LG to XL */}
       <Image
         className="hero-image absolute hidden z-30 lg:flex lg:left-auto lg:pb-16 lg:translate-x-0 lg:max-w-[520px] lg:top-1/2 lg:-translate-y-1/2 lg:right-5 xl:max-w-[662px] xl:right-10 2xl:hidden"
-        src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/image-homepage.webp"
+        src="https://cdn.sevenpreneur.com/image-homepage.webp"
         alt="Sevenpreneur Activities"
         width={2440}
         height={2440}
@@ -79,7 +79,7 @@ export default function HeroHomeSVP() {
       <Image
         className="side-decoration-left absolute flex w-full max-w-[180px] top-0 left-0 z-10 lg:max-w-[260px]"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/side-decoration.svg"
+          "https://cdn.sevenpreneur.com/side-decoration.svg"
         }
         alt="Side Decoration"
         width={400}
@@ -88,7 +88,7 @@ export default function HeroHomeSVP() {
       <Image
         className="side-decoration-right absolute flex w-full max-w-[180px] top-0 right-0 z-10 scale-x-[-1] lg:max-w-[260px]"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/side-decoration.svg"
+          "https://cdn.sevenpreneur.com/side-decoration.svg"
         }
         alt="Side Decoration"
         width={400}
@@ -99,7 +99,7 @@ export default function HeroHomeSVP() {
       <Image
         className="buildings absolute flex w-full bottom-0 z-10 sm:-bottom-16 lg:-bottom-24 xl:-bottom-36 2xl:-bottom-48 3xl:-bottom-64 4xl:-bottom-[380px] 5xl:-bottom-[520px]"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/building-images.webp"
+          "https://cdn.sevenpreneur.com/building-images.webp"
         }
         alt="Buildings"
         width={1000}
@@ -110,7 +110,7 @@ export default function HeroHomeSVP() {
       <Image
         className="hero-background absolute flex w-full -bottom-40 opacity-20 mix-blend-darken 2xl:-bottom-64 3xl:-bottom-96"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/skyscraper-background%20(1).webp"
+          "https://cdn.sevenpreneur.com/skyscraper-background%20(1).webp"
         }
         alt="Main Background"
         width={1000}

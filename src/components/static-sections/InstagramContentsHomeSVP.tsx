@@ -28,14 +28,14 @@ export default function InstagramContentsHomeSVP() {
             <div className="deep-data flex flex-col w-full gap-5 mt-[36px] lg:mt-[72px] lg:gap-10">
               <Image
                 className="w-full"
-                src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/hvc-dd.webp"
+                src="https://cdn.sevenpreneur.com/hvc-dd.webp"
                 alt="Deep Data"
                 width={400}
                 height={400}
               />
               <Image
                 className="w-full"
-                src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/hvc-dd-1.webp"
+                src="https://cdn.sevenpreneur.com/hvc-dd-1.webp"
                 alt="Deep Data"
                 width={400}
                 height={400}
@@ -44,14 +44,14 @@ export default function InstagramContentsHomeSVP() {
             <div className="flash flex flex-col w-full gap-5 lg:gap-10">
               <Image
                 className="w-full"
-                src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/hvc-flash.webp"
+                src="https://cdn.sevenpreneur.com/hvc-flash.webp"
                 alt="Deep Data"
                 width={400}
                 height={400}
               />
               <Image
                 className="w-full"
-                src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/hvc-flash-1.webp"
+                src="https://cdn.sevenpreneur.com/hvc-flash-1.webp"
                 alt="Deep Data"
                 width={400}
                 height={400}
@@ -60,14 +60,14 @@ export default function InstagramContentsHomeSVP() {
             <div className="founder-series flex flex-col w-full gap-5 sm:mt-[68px] lg:mt-[124px] lg:gap-10">
               <Image
                 className="w-full"
-                src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/hvc-fs.webp"
+                src="https://cdn.sevenpreneur.com/hvc-fs.webp"
                 alt="Deep Data"
                 width={400}
                 height={400}
               />
               <Image
                 className="w-full"
-                src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/hvc-fs-1.webp"
+                src="https://cdn.sevenpreneur.com/hvc-fs-1.webp"
                 alt="Deep Data"
                 width={400}
                 height={400}
@@ -76,14 +76,14 @@ export default function InstagramContentsHomeSVP() {
             <div className="think-like-this flex flex-col w-full gap-5 -mt-[36px] sm:mt-[24px] lg:gap-10">
               <Image
                 className="w-full"
-                src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/hvc-tlt.webp"
+                src="https://cdn.sevenpreneur.com/hvc-tlt.webp"
                 alt="Deep Data"
                 width={400}
                 height={400}
               />
               <Image
                 className="w-full"
-                src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/hvc-tlt-1.webp"
+                src="https://cdn.sevenpreneur.com/hvc-tlt-1.webp"
                 alt="Deep Data"
                 width={400}
                 height={400}

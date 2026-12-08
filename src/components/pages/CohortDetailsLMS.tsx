@@ -89,7 +89,7 @@ export default function CohortDetailsLMS(props: CohortDetailsLMSProps) {
               <div className="certificate-gateway relative flex w-full aspect-[1280/494] rounded-lg overflow-hidden">
                 <Image
                   className="object-cover w-full h-full"
-                  src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/gateway-certificate.webp"
+                  src="https://cdn.sevenpreneur.com/gateway-certificate.webp"
                   alt="Certificate Gateway"
                   width={600}
                   height={600}

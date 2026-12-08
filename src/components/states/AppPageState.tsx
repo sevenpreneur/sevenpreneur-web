@@ -18,28 +18,28 @@ export const variantStyles: Record<
     message:
       "Sorry, the page you’re looking for doesn’t exist or may have been moved.",
     image:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/404-not-found-illustration.svg",
+      "https://cdn.sevenpreneur.com/404-not-found-illustration.svg",
   },
   FORBIDDEN: {
     title: "403 - Restricted Area",
     message:
       "This page is restricted. You might not have the right permissions to view it.",
     image:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/403-forbidden-illustration.svg",
+      "https://cdn.sevenpreneur.com/403-forbidden-illustration.svg",
   },
   ONLY_MOBILE: {
     title: "Optimized for Larger Screens",
     message:
       "For the best experience, access the platform using a device with a larger display like a desktop or tablet.",
     image:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/disallowed-mobile.svg",
+      "https://cdn.sevenpreneur.com/disallowed-mobile.svg",
   },
   DEVELOPMENT: {
     title: "This Page is Under Construction",
     message:
       "We’re working on something exciting! This page is currently under development and will be available soon. Stay tuned for updates.",
     image:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/under-construction.webp",
+      "https://cdn.sevenpreneur.com/under-construction.webp",
   },
 };
 

@@ -21,7 +21,7 @@ export default function HeroBlueprintProgramSVP(
             {/* <SBBP8Logo className="max-w-[142px] h-auto lg:max-w-[224px]" /> */}
             <Image
               className="w-[264px] h-auto lg:w-[432px]"
-              src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-sbbp-mifx.webp"
+              src="https://cdn.sevenpreneur.com/logo-sbbp-mifx.webp"
               alt="logo-sbbp-8-mifx"
               width={300}
               height={400}
@@ -136,7 +136,7 @@ export default function HeroBlueprintProgramSVP(
         {/* All Speakers Desktop 2XL */}
         <Image
           className="all-speakers absolute hidden max-w-[672px] -bottom-12 -right-10 2xl:flex"
-          src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sbbp-speakers-8-18-3%20(1).webp"
+          src="https://cdn.sevenpreneur.com/sbbp-speakers-8-18-3%20(1).webp"
           alt="Sevenpreneur Coach and Mentor"
           width={2440}
           height={2440}
@@ -147,7 +147,7 @@ export default function HeroBlueprintProgramSVP(
       {/* All Speakers Mobile - XL */}
       <Image
         className="all-speakers absolute flex max-w-[424px] bottom-0 left-1/2 -translate-x-1/2 z-30 lg:left-auto lg:translate-x-0 lg:max-w-[600px] lg:-bottom-5 lg:-right-8 xl:max-w-[662px] xl:-bottom-10 xl:right-5 2xl:hidden"
-        src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sbbp-speakers-8-18-3%20(1).webp"
+        src="https://cdn.sevenpreneur.com/sbbp-speakers-8-18-3%20(1).webp"
         alt="Sevenpreneur Coach and Mentor"
         width={2440}
         height={2440}
@@ -162,7 +162,7 @@ export default function HeroBlueprintProgramSVP(
       <Image
         className="maps absolute flex opacity-15 top-[200px] scale-150 z-10 lg:scale-100 lg:top-1/2 lg:-translate-y-1/2"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/hero-maps.webp"
+          "https://cdn.sevenpreneur.com/hero-maps.webp"
         }
         alt="Overlay Maps"
         width={1000}
@@ -173,7 +173,7 @@ export default function HeroBlueprintProgramSVP(
       <Image
         className="main-background absolute flex inset-0 w-full h-full object-cover"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/hero-background-sbbp.webp"
+          "https://cdn.sevenpreneur.com/hero-background-sbbp.webp"
         }
         alt="Main Background"
         width={1000}

@@ -6,7 +6,7 @@ import {
 import GetPrismaClient from "@/lib/prisma";
 import LogError from "@/lib/prisma-log-error";
 import GetQStashClient from "@/lib/qstash";
-import { supabase } from "@/lib/supabase";
+import { uploadObject } from "@/lib/r2";
 import {
   whatsappDownloadMediaRequest,
   whatsappGetMediaURLRequest,
@@ -402,30 +402,21 @@ export async function saveWhatsappAttachment(
     );
   }
 
-  const fileExt = getMediaURL.mime_type.split("/")[1] || "bin";
+  const fileExt =
+    getMediaURL.mime_type.split(";")[0].split("/")[1]?.trim() || "bin";
   const fileName = `${Date.now()}_${attachment.id}.${fileExt}`;
   const filePath = `whatsapp/${media_type}s/${fileName}`;
-  const { error: uploadError } = await supabase.storage
-    .from("sevenpreneur")
-    .upload(filePath, fileBuffer, {
-      contentType: getMediaURL.mime_type,
-      cacheControl: "3600",
-      upsert: false,
-    });
-
-  if (uploadError) {
-    throw new Error(
-      `Supabase upload failed for ${filePath}: ${uploadError.message}`
-    );
-  }
-
-  const { data } = supabase.storage.from("sevenpreneur").getPublicUrl(filePath);
+  const publicUrl = await uploadObject(
+    filePath,
+    fileBuffer,
+    getMediaURL.mime_type
+  );
 
   const updatedChat = await prisma.wAChat.updateManyAndReturn({
     data: {
       attachment: {
         ...attachment,
-        storage_url: data.publicUrl,
+        storage_url: publicUrl,
       },
     },
     where: { wam_id: wam_id },
@@ -436,5 +427,5 @@ export async function saveWhatsappAttachment(
     );
   }
 
-  return data.publicUrl;
+  return publicUrl;
 }

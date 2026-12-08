@@ -2,7 +2,7 @@
 import React, { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 import AppButton from "../buttons/AppButton";
-import { supabase } from "@/lib/supabase";
+import { useStorageUpload } from "@/lib/use-storage-upload";
 import { ImagePlusIcon, Loader2 } from "lucide-react";
 import { toast } from "sonner";
 
@@ -17,8 +17,9 @@ export default function UploadAvatarUserCMS({
 }: UploadAvatarUserCMS) {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [isUploading, setIsUploading] = useState(false);
+  const uploadToStorage = useStorageUpload();
   const defaultAvatar =
-    "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//default-avatar.svg.png";
+    "https://cdn.sevenpreneur.com/default-avatar.svg.png";
   const [imageUrl, setImageUrl] = useState(value || defaultAvatar);
 
   // Avatar Iteration when changed
@@ -63,32 +64,17 @@ export default function UploadAvatarUserCMS({
       toast.error("Invalid file extension. Please use a valid image format.");
       return;
     }
-    const fileName = `${Date.now()}.${fileExt}`;
-    const filePath = `avatars/${fileName}`;
-
-    // Upload to Supabase
     try {
       setIsUploading(true);
-      const { error: uploadError } = await supabase.storage
-        .from("sevenpreneur")
-        .upload(filePath, file, {
-          cacheControl: "3600",
-          upsert: false,
-        });
-      if (uploadError) {
-        console.error("Upload Error:", uploadError.message);
-        toast.error("Failed to upload image. Please try again.");
-        return;
-      }
-      const { data: publicUrlData } = supabase.storage
-        .from("sevenpreneur")
-        .getPublicUrl(filePath);
-      if (publicUrlData?.publicUrl) {
-        setImageUrl(publicUrlData.publicUrl);
-        onUpload(publicUrlData.publicUrl);
-      }
+      const publicUrl = await uploadToStorage(file, {
+        folder: "avatars",
+        extension: fileExt,
+      });
+      setImageUrl(publicUrl);
+      onUpload(publicUrl);
     } catch (error) {
-      toast.error("Error", { description: `${error}` });
+      console.error("Upload Error:", error);
+      toast.error("Failed to upload image. Please try again.");
     } finally {
       setIsUploading(false);
     }

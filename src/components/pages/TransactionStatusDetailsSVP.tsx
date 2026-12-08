@@ -133,7 +133,7 @@ export default function TransactionStatusDetailsSVP(
 
   // Product Conditional Rendering
   let productImage =
-    "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/empty-icon.svg";
+    "https://cdn.sevenpreneur.com/icon/empty-icon.svg";
   if (isCohort && props.cohortImage) {
     productImage = props.cohortImage;
   } else if (isEvent && props.eventImage) {
@@ -229,7 +229,7 @@ export default function TransactionStatusDetailsSVP(
                     className="object-cover w-full h-full"
                     src={
                       props.paymentChannelImage ||
-                      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/payment-icon/payment-mandiri.svg"
+                      "https://cdn.sevenpreneur.com/payment-icon/payment-mandiri.svg"
                     }
                     alt="Icon Payment"
                     width={100}
@@ -341,7 +341,7 @@ export default function TransactionStatusDetailsSVP(
                 <Image
                   className="object-cover w-full h-full"
                   src={
-                    "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//customer-service-icon.svg"
+                    "https://cdn.sevenpreneur.com/customer-service-icon.svg"
                   }
                   alt="helpdesk-icon"
                   width={100}

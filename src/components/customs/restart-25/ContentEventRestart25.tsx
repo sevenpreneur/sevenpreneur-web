@@ -18,7 +18,7 @@ export default function ContentEventRestart25() {
                 <Image
                   className="object-contain w-full h-full"
                   src={
-                    "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sponsor-restart/sponsor-genesis.svg"
+                    "https://cdn.sevenpreneur.com/sponsor-restart/sponsor-genesis.svg"
                   }
                   alt="Genesis Logo"
                   width={500}
@@ -29,7 +29,7 @@ export default function ContentEventRestart25() {
                 <Image
                   className="object-contain w-full h-full"
                   src={
-                    "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sponsor-restart/sponsor-kuningan-city.svg"
+                    "https://cdn.sevenpreneur.com/sponsor-restart/sponsor-kuningan-city.svg"
                   }
                   alt="Kuningan City Logo"
                   width={500}

@@ -20,7 +20,7 @@ export default function PriceItemCardCMS({
       <Image
         className="object-cover z-0"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//price-container-final.webp"
+          "https://cdn.sevenpreneur.com/price-container-final.webp"
         }
         alt="price-container"
         fill

@@ -28,8 +28,8 @@ export default function AppSidebar({
 
   // Global collapsed logo (square mark) — long logos are provided per sidebar.
   const squareLogoURL = isDark
-    ? "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-sevenpreneur-square.svg"
-    : "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-sevenpreneur-square-white.svg";
+    ? "https://cdn.sevenpreneur.com/logo-sevenpreneur-square.svg"
+    : "https://cdn.sevenpreneur.com/logo-sevenpreneur-square-white.svg";
 
   return (
     <div

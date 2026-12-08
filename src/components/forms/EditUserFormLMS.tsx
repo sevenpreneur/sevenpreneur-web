@@ -214,7 +214,7 @@ export default function EditUserFormLMS(props: EditUserFormLMSProps) {
         <Image
           className="bg-image object-cover w-full h-full z-0"
           src={
-            "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/bg-profile-acc.webp"
+            "https://cdn.sevenpreneur.com/bg-profile-acc.webp"
           }
           alt="Update Avatar"
           width={800}

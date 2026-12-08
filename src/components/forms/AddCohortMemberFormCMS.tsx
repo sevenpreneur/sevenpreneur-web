@@ -178,7 +178,7 @@ export default function AddCohortMemberFormCMS(
                       label: post.full_name,
                       image:
                         post.avatar ||
-                        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png",
+                        "https://cdn.sevenpreneur.com/default-avatar.svg.png",
                     }))}
                 />
               )}

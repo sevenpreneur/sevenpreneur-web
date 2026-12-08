@@ -244,13 +244,13 @@ export default function LearningDetailsLMS(props: LearningDetailsLMSProps) {
                         sessionUserName={props.sessionUserName}
                         sessionUserAvatar={
                           props.sessionUserAvatar ||
-                          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+                          "https://cdn.sevenpreneur.com/default-avatar.svg.png"
                         }
                         discussionStarterId={post.id}
                         discussionStarterAuthorName={post.full_name}
                         discussionStarterAuthorAvatar={
                           post.avatar ||
-                          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+                          "https://cdn.sevenpreneur.com/default-avatar.svg.png"
                         }
                         discussionStarterMessage={post.message}
                         discussionStarterTotalReplies={post.reply_count}

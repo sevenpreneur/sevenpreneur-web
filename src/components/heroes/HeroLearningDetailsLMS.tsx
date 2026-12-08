@@ -48,7 +48,7 @@ export default function HeroLearningDetailsLMS({
       <Image
         className="object-cover w-full h-full inset-0 dark:brightness-[0.2]"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/bg-learning.webp"
+          "https://cdn.sevenpreneur.com/bg-learning.webp"
         }
         alt={learningSessionName}
         width={800}

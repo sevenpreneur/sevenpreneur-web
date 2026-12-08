@@ -1,4 +1,5 @@
 "use client";
+import { isStorageUrl } from "@/lib/cdn";
 import { Switch } from "@/components/ui/switch";
 import { StatusType } from "@/lib/app-types";
 import { trpc } from "@/trpc/client";
@@ -63,7 +64,7 @@ export default function EditProjectFormCMS({
   useEffect(() => {
     if (!initialData) return;
     const url = initialData.document_url || "";
-    const isSupabaseFile = url.includes("supabase.co");
+    const isStorageFile = isStorageUrl(url);
 
     if (initialData) {
       setFormData({
@@ -82,7 +83,7 @@ export default function EditProjectFormCMS({
     }
 
     if (url) {
-      setSelectedUploadMethod(isSupabaseFile ? "upload" : "attach");
+      setSelectedUploadMethod(isStorageFile ? "upload" : "attach");
     } else {
       setSelectedUploadMethod("");
     }

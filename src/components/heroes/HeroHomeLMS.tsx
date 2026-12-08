@@ -11,7 +11,7 @@ export default function HeroGreetingsLMS(props: HeroGreetingsLMSProps) {
       <Image
         className="hero-image object-cover w-full h-full inset-0"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/bg-greetings.webp"
+          "https://cdn.sevenpreneur.com/bg-greetings.webp"
         }
         alt="Welcome Dashboard"
         width={800}

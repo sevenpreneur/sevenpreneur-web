@@ -23,7 +23,7 @@ interface CreateB2BLeadFormCMSProps {
 }
 
 const DEFAULT_AVATAR =
-  "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png";
+  "https://cdn.sevenpreneur.com/default-avatar.svg.png";
 
 const PRODUCT_OPTIONS = [
   { label: "Sponsorship", value: B2BProductEnum.SPONSORSHIP },

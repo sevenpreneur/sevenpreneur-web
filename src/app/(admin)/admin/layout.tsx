@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     images: [
       {
-        url: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/meta-og-image-sevenpreneur-2.webp",
+        url: "https://cdn.sevenpreneur.com/meta-og-image-sevenpreneur-2.webp",
         width: 800,
         height: 600,
       },

@@ -98,7 +98,7 @@ export default function SidebarMobileSVP(props: SidebarMobileSVPProps) {
                     src={
                       props.isLoggedIn
                         ? props.userAvatar
-                        : "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+                        : "https://cdn.sevenpreneur.com/default-avatar.svg.png"
                     }
                     alt="User Avatar"
                     width={320}

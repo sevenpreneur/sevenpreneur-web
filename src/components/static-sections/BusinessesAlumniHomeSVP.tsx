@@ -6,103 +6,103 @@ export default function BusinessesAlumniHomeSVP() {
     {
       name: "Antarestar",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-antarestar.svg",
+        "https://cdn.sevenpreneur.com/alumni-antarestar.svg",
       company_url: "https://antarestar.com/",
     },
     {
       name: "Gentanala",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-gentanala.svg",
+        "https://cdn.sevenpreneur.com/alumni-gentanala.svg",
       company_url: "https://www.instagram.com/gentanala/",
     },
     {
       name: "Geprekin Aja",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-geprekin-aja.webp",
+        "https://cdn.sevenpreneur.com/alumni-geprekin-aja.webp",
       company_url: "https://geprekinaja.com/",
     },
     {
       name: "Mulai Travel",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-mulai-travel.webp",
+        "https://cdn.sevenpreneur.com/alumni-mulai-travel.webp",
       company_url: "https://www.mulai.travel/",
     },
     {
       name: "Koffietogo",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-koffietogo.webp",
+        "https://cdn.sevenpreneur.com/alumni-koffietogo.webp",
       company_url: "https://www.instagram.com/koffietogo.id/",
     },
     {
       name: "Sehati Life",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-sehati.webp",
+        "https://cdn.sevenpreneur.com/alumni-sehati.webp",
       company_url: "https://www.instagram.com/sehati.life/",
     },
     {
       name: "Pixify Studio",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-pixify-studio.webp",
+        "https://cdn.sevenpreneur.com/alumni-pixify-studio.webp",
       company_url: "https://pixify.id/pricelist/",
     },
     {
       name: "Haventwined",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-haventwined.webp",
+        "https://cdn.sevenpreneur.com/alumni-haventwined.webp",
       company_url: "https://www.haventwined.com/",
     },
     {
       name: "MySkill",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-myskill.svg",
+        "https://cdn.sevenpreneur.com/alumni-myskill.svg",
       company_url: "https://myskill.id/",
     },
     {
       name: "Culture Stock",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-culture-stock.webp",
+        "https://cdn.sevenpreneur.com/alumni-culture-stock.webp",
       company_url: "https://culturestock.id/",
     },
     {
       name: "Dimtime",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-dimtime.webp",
+        "https://cdn.sevenpreneur.com/alumni-dimtime.webp",
       company_url: "https://www.instagram.com/_dimtime/",
     },
     {
       name: "Apotek Sehat Berkat",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-apt-sehat-berkat.webp",
+        "https://cdn.sevenpreneur.com/alumni-apt-sehat-berkat.webp",
       company_url: "https://www.instagram.com/apoteksehatberkat/",
     },
     {
       name: "Monsphysio",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-monsphysio.webp",
+        "https://cdn.sevenpreneur.com/alumni-monsphysio.webp",
       company_url: "https://www.monsphysio.com/",
     },
     {
       name: "Vistara Nataruang",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-vistara-nataruang.webp",
+        "https://cdn.sevenpreneur.com/alumni-vistara-nataruang.webp",
       company_url: "https://www.instagram.com/vistara.nataruang/",
     },
     {
       name: "Tumbuh Jaya",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-tumbuh-jaya.webp",
+        "https://cdn.sevenpreneur.com/alumni-tumbuh-jaya.webp",
       company_url: "https://www.tumbuhjaya.com/",
     },
     {
       name: "Sandhika Karyatama",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-sandhika-karyatama.webp",
+        "https://cdn.sevenpreneur.com/alumni-sandhika-karyatama.webp",
       company_url: "https://www.instagram.com/sandhika.karyatama/",
     },
     {
       name: "Mandala Bumantara",
       logo_image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/alumni-mandala-bumantara.webp",
+        "https://cdn.sevenpreneur.com/alumni-mandala-bumantara.webp",
       company_url: "https://www.mandalabumantara.com/",
     },
     // {

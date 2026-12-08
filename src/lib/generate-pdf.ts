@@ -1,7 +1,7 @@
 import jsPDF from "jspdf";
 
 const CERTIFICATE_CANVAS_URL =
-  "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/certificate_canvas.png";
+  "https://cdn.sevenpreneur.com/certificate_canvas.png";
 
 interface GenerateCohortCertificateParams {
   fullName: string;

@@ -10,7 +10,7 @@ import B2BActionFormFieldsCMS, {
 } from "./B2BActionFormFieldsCMS";
 
 const DEFAULT_AVATAR =
-  "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png";
+  "https://cdn.sevenpreneur.com/default-avatar.svg.png";
 
 interface EditB2BActionFormCMSProps {
   sessionToken: string;

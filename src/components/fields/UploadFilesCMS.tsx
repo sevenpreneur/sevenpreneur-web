@@ -1,7 +1,7 @@
 "use client";
 import { FileVariant } from "@/lib/app-types";
 import { getFileVariantFromURL } from "@/lib/file-variants";
-import { supabase } from "@/lib/supabase";
+import { useStorageUpload } from "@/lib/use-storage-upload";
 import { X } from "lucide-react";
 import Image from "next/image";
 import React, { useRef, useState } from "react";
@@ -22,6 +22,7 @@ export default function UploadFilesCMS({
   const [isUploading, setIsUploading] = useState(false);
   const [uploadProgress, setUploadProgress] = useState(0);
   const [selectedFileName, setSelectedFileName] = useState<string | null>(null);
+  const uploadToStorage = useStorageUpload();
 
   // Trigger input via button
   const handleUploadClick = () => {
@@ -57,9 +58,6 @@ export default function UploadFilesCMS({
       toast.error("Invalid file extension. Please use a valid file format.");
       return;
     }
-    const fileName = `${Date.now()}.${fileExt}`;
-    const filePath = `modules/${fileName}`;
-
     // Upload Simulation
     const progressSteps = [0, 30, 60, 80];
     let currentStep = 0;
@@ -76,28 +74,17 @@ export default function UploadFilesCMS({
       }
     }, 300);
 
-    // Upload to Supabase
     try {
-      const { error: uploadError } = await supabase.storage
-        .from("sevenpreneur")
-        .upload(filePath, file, {
-          cacheControl: "3600",
-          upsert: false,
-        });
-      if (uploadError) {
-        console.error("Upload Error:", uploadError.message);
-        toast.error("Failed to upload file. Please try again.");
-        return;
-      }
-      const { data: publicUrlData } = supabase.storage
-        .from("sevenpreneur")
-        .getPublicUrl(filePath);
-      if (publicUrlData?.publicUrl) {
-        onUpload(publicUrlData.publicUrl);
-      }
+      const publicUrl = await uploadToStorage(file, {
+        folder: "modules",
+        extension: fileExt,
+      });
+      onUpload(publicUrl);
     } catch (error) {
-      toast.error("Error", { description: `${error}` });
+      console.error("Upload Error:", error);
+      toast.error("Failed to upload file. Please try again.");
     } finally {
+      clearInterval(fakeProgressInterval);
       setUploadProgress(100);
       setIsUploading(false);
       event.target.value = "";
@@ -125,7 +112,7 @@ export default function UploadFilesCMS({
                 <Image
                   className="object-cover w-full h-full"
                   src={
-                    "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//upload-file-icon.svg"
+                    "https://cdn.sevenpreneur.com/upload-file-icon.svg"
                   }
                   alt="Upload File"
                   width={200}

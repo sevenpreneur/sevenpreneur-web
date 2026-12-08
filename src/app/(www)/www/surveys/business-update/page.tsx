@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     siteName: "Sevenpreneur",
     images: [
       {
-        url: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/meta-og-image-sevenpreneur-1.webp",
+        url: "https://cdn.sevenpreneur.com/meta-og-image-sevenpreneur-1.webp",
         width: 800,
         height: 600,
       },
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     description:
       "Pembaruan informasi bisnis agar data bisnismu tetap akurat dan membantu Sevenpreneur memberi rekomendasi yang lebih relevan",
     images:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/meta-og-image-sevenpreneur-1.webp",
+      "https://cdn.sevenpreneur.com/meta-og-image-sevenpreneur-1.webp",
   },
   robots: {
     index: false,

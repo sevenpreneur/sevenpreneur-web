@@ -41,7 +41,7 @@ export async function generateMetadata({
       siteName: "Sevenpreneur",
       images: [
         {
-          url: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/meta-og-image-sevenpreneur-1.webp",
+          url: "https://cdn.sevenpreneur.com/meta-og-image-sevenpreneur-1.webp",
           width: 1200,
           height: 630,
         },
@@ -53,7 +53,7 @@ export async function generateMetadata({
       description:
         "Detail transaksi tersedia di sini. Cek status, nominal, dan informasi produk dengan mudah.",
       images:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/meta-og-image-sevenpreneur-1.webp",
+        "https://cdn.sevenpreneur.com/meta-og-image-sevenpreneur-1.webp",
     },
     robots: {
       index: false,

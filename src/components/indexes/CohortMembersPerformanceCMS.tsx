@@ -1,7 +1,7 @@
 "use client";
 import { Progress } from "@/components/ui/progress";
 import { generateCohortCertificate } from "@/lib/generate-pdf";
-import { supabase } from "@/lib/supabase";
+import { useStorageUpload } from "@/lib/use-storage-upload";
 import { trpc } from "@/trpc/client";
 import { Award, Eye, Loader2, Search } from "lucide-react";
 import Image from "next/image";
@@ -40,6 +40,7 @@ export default function CohortMembersPerformanceCMS({
 }: CohortMembersPerformanceCMSProps) {
   const utils = trpc.useUtils();
   const updateCohortMember = trpc.update.cohortMember.useMutation();
+  const uploadToStorage = useStorageUpload();
 
   const [keyword, setKeyword] = useState("");
   const [debouncedKeyword, setDebouncedKeyword] = useState("");
@@ -120,30 +121,16 @@ export default function CohortMembersPerformanceCMS({
           fullName: member.full_name,
           cohortName: cohortName,
         });
-        const slug = member.full_name
-          .replace(/[^a-zA-Z0-9]+/g, "-")
-          .replace(/^-+|-+$/g, "")
-          .toLowerCase();
-        const filePath = `certificates/${Date.now()}-${slug}.pdf`;
-        const { error: uploadError } = await supabase.storage
-          .from("sevenpreneur")
-          .upload(filePath, pdfBlob, {
-            contentType: "application/pdf",
-            upsert: false,
-          });
-        if (uploadError) {
-          throw new Error(uploadError.message);
-        }
-        const { data: publicUrlData } = supabase.storage
-          .from("sevenpreneur")
-          .getPublicUrl(filePath);
-        if (!publicUrlData?.publicUrl) {
-          throw new Error("Failed to resolve uploaded certificate URL");
-        }
+        const publicUrl = await uploadToStorage(pdfBlob, {
+          folder: "certificates",
+          extension: "pdf",
+          contentType: "application/pdf",
+          nameHint: member.full_name,
+        });
         await updateCohortMember.mutateAsync({
           user_id: member.id,
           cohort_id: cohortId,
-          certificate_url: publicUrlData.publicUrl,
+          certificate_url: publicUrl,
         });
         successCount += 1;
       } catch (error) {
@@ -247,7 +234,7 @@ export default function CohortMembersPerformanceCMS({
                               className="object-cover w-full h-full"
                               src={
                                 post.avatar ||
-                                "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//default-avatar.svg.png"
+                                "https://cdn.sevenpreneur.com/default-avatar.svg.png"
                               }
                               alt={post.full_name}
                               width={300}

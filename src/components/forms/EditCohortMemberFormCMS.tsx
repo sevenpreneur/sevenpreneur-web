@@ -1,7 +1,7 @@
 "use client";
 import { Switch } from "@/components/ui/switch";
 import { generateCohortCertificate } from "@/lib/generate-pdf";
-import { supabase } from "@/lib/supabase";
+import { useStorageUpload } from "@/lib/use-storage-upload";
 import { trpc } from "@/trpc/client";
 import { Award, Info, Loader2, Star, X } from "lucide-react";
 import { FormEvent, useEffect, useState } from "react";
@@ -30,6 +30,7 @@ export default function EditCohortMemberFormCMS(
   const utils = trpc.useUtils();
   const updateCohortMember = trpc.update.cohortMember.useMutation();
   const setAttendance = trpc.create.attendance.useMutation();
+  const uploadToStorage = useStorageUpload();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isGeneratingCertificate, setIsGeneratingCertificate] = useState(false);
   const [isScout, setIsScout] = useState(false);
@@ -116,32 +117,16 @@ export default function EditCohortMemberFormCMS(
         fullName: memberDetails.full_name,
         cohortName: memberDetails.cohort_name,
       });
-      const slug = memberDetails.full_name
-        .replace(/[^a-zA-Z0-9]+/g, "-")
-        .replace(/^-+|-+$/g, "")
-        .toLowerCase();
-      const filePath = `certificates/${Date.now()}-${slug}.pdf`;
-      const { error: uploadError } = await supabase.storage
-        .from("sevenpreneur")
-        .upload(filePath, pdfBlob, {
-          contentType: "application/pdf",
-          upsert: false,
-        });
-      if (uploadError) {
-        toast.error("Failed to upload certificate", {
-          description: uploadError.message,
-        });
-        return;
-      }
-      const { data: publicUrlData } = supabase.storage
-        .from("sevenpreneur")
-        .getPublicUrl(filePath);
-      if (publicUrlData?.publicUrl) {
-        setCertificateURL(publicUrlData.publicUrl);
-        toast.success("Certificate generated", {
-          description: "Click Save Changes to attach it to this member.",
-        });
-      }
+      const publicUrl = await uploadToStorage(pdfBlob, {
+        folder: "certificates",
+        extension: "pdf",
+        contentType: "application/pdf",
+        nameHint: memberDetails.full_name,
+      });
+      setCertificateURL(publicUrl);
+      toast.success("Certificate generated", {
+        description: "Click Save Changes to attach it to this member.",
+      });
     } catch (error) {
       toast.error("Failed to generate certificate", {
         description: error instanceof Error ? error.message : String(error),
@@ -211,7 +196,7 @@ export default function EditCohortMemberFormCMS(
               userName={memberDetails.full_name}
               userAvatar={
                 memberDetails.avatar ||
-                "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+                "https://cdn.sevenpreneur.com/default-avatar.svg.png"
               }
               userEmail={memberDetails.email}
               userPhoneNumber={memberDetails.phone_number || ""}

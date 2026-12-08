@@ -164,7 +164,7 @@ export default function GenerateAICompetitorGraderLMS(
           <div className="flex w-7">
             <Image
               className="object-cover w-full h-full"
-              src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sparkles-icon.svg"
+              src="https://cdn.sevenpreneur.com/sparkles-icon.svg"
               alt="AI Icon"
               height={100}
               width={100}

@@ -418,7 +418,7 @@ export default function EditLearningFormCMS(props: EditLearningFormCMSProps) {
                     educatorUserList.list.map((post) => ({
                       image:
                         post.avatar ||
-                        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png",
+                        "https://cdn.sevenpreneur.com/default-avatar.svg.png",
                       label: post.full_name,
                       value: post.id,
                     })) || []

@@ -16,22 +16,22 @@ const conferenceVariant: Record<
 > = {
   GMEET: {
     conferenceIcon:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/gmeet-icon.webp",
+      "https://cdn.sevenpreneur.com/icon/gmeet-icon.webp",
     conferenceName: "Google Meet",
   },
   ZOOM: {
     conferenceIcon:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/zoom-icon.webp",
+      "https://cdn.sevenpreneur.com/icon/zoom-icon.webp",
     conferenceName: "Zoom Meeting",
   },
   TEAMS: {
     conferenceIcon:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/teams-icon.webp",
+      "https://cdn.sevenpreneur.com/icon/teams-icon.webp",
     conferenceName: "MicrosoftTeams",
   },
   UNKNOWN: {
     conferenceIcon:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/unknown-call-icon.webp",
+      "https://cdn.sevenpreneur.com/icon/unknown-call-icon.webp",
     conferenceName: "Unknown",
   },
 };

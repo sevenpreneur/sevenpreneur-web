@@ -110,7 +110,7 @@ export default function HeroVideoCourseSVP({
             <Image
               className="object-contain"
               src={
-                "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/playlists/RESTART-CONFERENCE-2025-LOGO.svg"
+                "https://cdn.sevenpreneur.com/playlists/RESTART-CONFERENCE-2025-LOGO.svg"
               }
               alt={playlistName}
               width={800}
@@ -139,7 +139,7 @@ export default function HeroVideoCourseSVP({
                     className="object-cover w-full h-full"
                     src={
                       post.avatar ||
-                      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//default-avatar.svg.png"
+                      "https://cdn.sevenpreneur.com/default-avatar.svg.png"
                     }
                     alt={post.full_name}
                     width={150}

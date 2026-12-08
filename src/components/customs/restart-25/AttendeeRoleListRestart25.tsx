@@ -7,32 +7,32 @@ export default function AttendeeRoleListRestart25() {
     {
       title: "C-Level Executives",
       subtitle: "(CEO, Managing Director, Chairman, Director)",
-      icon: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/icon-c-executive.svg",
+      icon: "https://cdn.sevenpreneur.com/icon/icon-c-executive.svg",
     },
     {
       title: "C-Level Operators",
       subtitle: "(CIO / CTO / COO / CFO)",
-      icon: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/icon-c-operation.svg",
+      icon: "https://cdn.sevenpreneur.com/icon/icon-c-operation.svg",
     },
     {
       title: "Product and Innovation Leaders",
       subtitle: "",
-      icon: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/icon-innovations.svg",
+      icon: "https://cdn.sevenpreneur.com/icon/icon-innovations.svg",
     },
     {
       title: "Growth Catalysts and Strategic Visionaries",
       subtitle: "",
-      icon: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/icon-growth.svg",
+      icon: "https://cdn.sevenpreneur.com/icon/icon-growth.svg",
     },
     {
       title: "Startup Founders and Investors",
       subtitle: "",
-      icon: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/icon-investor.svg",
+      icon: "https://cdn.sevenpreneur.com/icon/icon-investor.svg",
     },
     {
       title: "Business Development and Partnerships Executives",
       subtitle: "",
-      icon: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/icon-c-operations.svg",
+      icon: "https://cdn.sevenpreneur.com/icon/icon-c-operations.svg",
     },
   ];
 

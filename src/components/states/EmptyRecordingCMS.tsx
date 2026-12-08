@@ -19,7 +19,7 @@ export default function EmptyRecordingCMS({
           <Image
             className="object-cover w-full h-full"
             src={
-              "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//video-recording-null.webp"
+              "https://cdn.sevenpreneur.com/video-recording-null.webp"
             }
             alt="empty-cms"
             width={500}

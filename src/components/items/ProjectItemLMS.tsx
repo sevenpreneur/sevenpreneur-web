@@ -21,7 +21,7 @@ export default function ProjectItemLMS(props: ProjectItemLMSProps) {
         <div className="project-icon size-12 rounded-md shrink-0 overflow-hidden">
           <Image
             className="object-cover w-full h-full"
-            src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/project-icon.svg"
+            src="https://cdn.sevenpreneur.com/icon/project-icon.svg"
             alt={props.projectName}
             width={80}
             height={80}

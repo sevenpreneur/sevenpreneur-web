@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     siteName: "Sevenpreneur",
     images: [
       {
-        url: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/meta-og-image-sevenpreneur-1.webp",
+        url: "https://cdn.sevenpreneur.com/meta-og-image-sevenpreneur-1.webp",
         width: 1200,
         height: 630,
       },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Akses platform eksklusif yang dirancang untuk bertumbuh bersama dan wujudkan bisnis terbaikmu. Login sekarang dan lanjutkan.",
     images:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/meta-og-image-sevenpreneur-1.webp",
+      "https://cdn.sevenpreneur.com/meta-og-image-sevenpreneur-1.webp",
   },
   robots: {
     index: true,

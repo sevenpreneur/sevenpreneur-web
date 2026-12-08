@@ -16,7 +16,7 @@ export default function HeroPlaylistDetailsLMS(
       <Image
         className="object-cover w-full h-full"
         src={
-          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/hero-restart-vod.webp"
+          "https://cdn.sevenpreneur.com/hero-restart-vod.webp"
         }
         alt="Hero Banner Playlist"
         fill

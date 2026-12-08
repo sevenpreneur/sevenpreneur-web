@@ -123,7 +123,7 @@ export default function TransactionDetailsCMS({
               userName={transactionDetails?.user_full_name || "-"}
               userAvatar={
                 transactionDetails?.user_avatar ||
-                "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+                "https://cdn.sevenpreneur.com/default-avatar.svg.png"
               }
               userEmail={transactionDetails?.user_email || ""}
               userPhoneNumber={transactionDetails?.user_phone_number || ""}

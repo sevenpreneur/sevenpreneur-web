@@ -59,7 +59,7 @@ export default function ArticleListMobileSVP(props: ArticleListMobileSVPProps) {
           </div>
           <SpecialTopicArticleSVP
             topicName="AI & Technology"
-            topicImage="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/poster-sc.webp"
+            topicImage="https://cdn.sevenpreneur.com/poster-sc.webp"
             articleList={props.aiTechCategory}
           />
           <div className="article-list flex flex-col gap-5">
@@ -94,7 +94,7 @@ export default function ArticleListMobileSVP(props: ArticleListMobileSVPProps) {
           </div>
           <SpecialTopicArticleSVP
             topicName="Economy"
-            topicImage="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/poster-sc-makro%20(1).webp"
+            topicImage="https://cdn.sevenpreneur.com/poster-sc-makro%20(1).webp"
             articleList={props.economyCategory}
           />
         </div>

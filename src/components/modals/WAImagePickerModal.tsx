@@ -1,5 +1,5 @@
 "use client";
-import { supabase } from "@/lib/supabase";
+import { useStorageUpload } from "@/lib/use-storage-upload";
 import { trpc } from "@/trpc/client";
 import { ArrowLeft, ArrowUp, Loader2, Upload, X } from "lucide-react";
 import Image from "next/image";
@@ -33,6 +33,7 @@ export default function WAImagePickerModal({
 
   const utils = trpc.useUtils();
   const createAsset = trpc.create.wa.asset.useMutation();
+  const uploadToStorage = useStorageUpload();
 
   const { data, isLoading: isFetchingAssets } = trpc.list.wa.assets.useQuery(
     { type: "IMAGE" },
@@ -84,28 +85,12 @@ export default function WAImagePickerModal({
       return;
     }
 
-    const filePath = `whatsapp/images/${Date.now()}.${fileExt}`;
-
     try {
       setIsUploading(true);
-      const { error: uploadError } = await supabase.storage
-        .from("sevenpreneur")
-        .upload(filePath, file, { cacheControl: "3600", upsert: false });
-
-      if (uploadError) {
-        toast.error("Failed to upload image");
-        return;
-      }
-
-      const { data: publicUrlData } = supabase.storage
-        .from("sevenpreneur")
-        .getPublicUrl(filePath);
-
-      const publicUrl = publicUrlData?.publicUrl;
-      if (!publicUrl) {
-        toast.error("Failed to get image URL");
-        return;
-      }
+      const publicUrl = await uploadToStorage(file, {
+        folder: "whatsapp/images",
+        extension: fileExt,
+      });
 
       createAsset.mutate(
         { url: publicUrl, type: "IMAGE" },

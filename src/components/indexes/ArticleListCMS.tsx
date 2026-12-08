@@ -199,7 +199,7 @@ export default function ArticleListCMS(props: ArticleListCMSProps) {
                               <Image
                                 src={
                                   post.author.avatar ||
-                                  "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+                                  "https://cdn.sevenpreneur.com/default-avatar.svg.png"
                                 }
                                 alt={post.author.full_name}
                                 className="aspect-video object-cover"
@@ -221,7 +221,7 @@ export default function ArticleListCMS(props: ArticleListCMSProps) {
                               <Image
                                 src={
                                   post.reviewer.avatar ||
-                                  "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+                                  "https://cdn.sevenpreneur.com/default-avatar.svg.png"
                                 }
                                 alt={post.reviewer.full_name}
                                 className="aspect-video object-cover"

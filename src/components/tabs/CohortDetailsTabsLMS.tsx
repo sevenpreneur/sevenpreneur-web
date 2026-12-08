@@ -119,7 +119,7 @@ export default function CohortDetailsTabsLMS(props: CohortDetailsTabsLMSProps) {
                     }
                     learningSessionEducatorAvatar={
                       post.speaker?.avatar ||
-                      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+                      "https://cdn.sevenpreneur.com/default-avatar.svg.png"
                     }
                     learningSessionDate={post.meeting_date}
                     learningSessionPlace={
@@ -190,7 +190,7 @@ export default function CohortDetailsTabsLMS(props: CohortDetailsTabsLMSProps) {
                   userName={post.full_name}
                   userAvatar={
                     post.avatar ||
-                    "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+                    "https://cdn.sevenpreneur.com/default-avatar.svg.png"
                   }
                   userEmail={post.email}
                 />

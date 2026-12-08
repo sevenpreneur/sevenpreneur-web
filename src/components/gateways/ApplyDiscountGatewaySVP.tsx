@@ -17,7 +17,7 @@ export default function ApplyDiscountGatewaySVP({
             <Image
               className="object-cover w-full h-full"
               src={
-                "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/discount-icon.svg"
+                "https://cdn.sevenpreneur.com/icon/discount-icon.svg"
               }
               alt="discount-icon"
               width={100}

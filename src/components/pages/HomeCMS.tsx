@@ -175,7 +175,7 @@ export default function HomeCMS(props: HomeCMSProps) {
           </div>
           <Image
             className="object-cover w-full h-full"
-            src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/hello-dashboard.webp"
+            src="https://cdn.sevenpreneur.com/hello-dashboard.webp"
             alt="Header"
             fill
           />

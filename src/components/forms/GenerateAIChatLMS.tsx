@@ -37,7 +37,7 @@ export default function GenerateAIChatLMS({
         <div className="ai-image size-16 rounded-full overflow-hidden">
           <Image
             className="object-cover w-full h-full"
-            src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-sevenpreneur-square.svg"
+            src="https://cdn.sevenpreneur.com/logo-sevenpreneur-square.svg"
             alt="Sevenpreneur Logo"
             width={600}
             height={600}

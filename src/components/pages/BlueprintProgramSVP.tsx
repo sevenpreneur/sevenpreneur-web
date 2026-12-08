@@ -48,7 +48,7 @@ export default function BlueprintProgramSVP(props: BlueprintProgramSVPProps) {
         <Image
           className="object-cover w-full h-full"
           src={
-            "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/floating-button-sbbp8.webp"
+            "https://cdn.sevenpreneur.com/floating-button-sbbp8.webp"
           }
           alt="Actions Button"
           width={500}

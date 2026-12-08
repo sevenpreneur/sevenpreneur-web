@@ -10,7 +10,7 @@ export default function CoachesHomeSVP() {
       description:
         "Lewat framework, Raymond Chin mengubah cara orang memahami dan memenangkan bisnis.",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/svp-coach-raymond.webp",
+        "https://cdn.sevenpreneur.com/svp-coach-raymond.webp",
     },
     {
       name: "Suwandi Soh",
@@ -19,7 +19,7 @@ export default function CoachesHomeSVP() {
       description:
         "Fokus pada cara kerja, Suwandi Soh menyusun sistem agar bisnis berjalan efektif dan scalable.",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/svp-coach-suwandi.webp",
+        "https://cdn.sevenpreneur.com/svp-coach-suwandi.webp",
     },
     {
       name: "Ferry Irwandi",
@@ -28,7 +28,7 @@ export default function CoachesHomeSVP() {
       description:
         "Dengan pendekatan khas akademis, Ferry menjelaskan bisnis lewat logika angka dan rasio keuangan.",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/svp-coach-ferry.webp",
+        "https://cdn.sevenpreneur.com/svp-coach-ferry.webp",
     },
     {
       name: "Berry Boen",
@@ -37,7 +37,7 @@ export default function CoachesHomeSVP() {
       description:
         "Menggabungkan people dan process, Berry Boen menyelaraskan tim dan sistem untuk menghasilkan eksekusi yang presisi.",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/svp-coach-berry.webp",
+        "https://cdn.sevenpreneur.com/svp-coach-berry.webp",
     },
     {
       name: "Basuki T. Purnama (Ahok)",
@@ -46,7 +46,7 @@ export default function CoachesHomeSVP() {
       description:
         "Tegas tanpa  kompromi, leader yang menjaga integritas dan mendorong sistem yang lebih transparan.",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/svp-coach-ahok.webp",
+        "https://cdn.sevenpreneur.com/svp-coach-ahok.webp",
     },
     {
       name: "Sigit Djokosoetono",
@@ -55,7 +55,7 @@ export default function CoachesHomeSVP() {
       description:
         "Dikenal sebagai sosok di balik konsistensi layanan dan kepercayaan yang melekat pada Bluebird.",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/svp-coach-sigit.webp",
+        "https://cdn.sevenpreneur.com/svp-coach-sigit.webp",
     },
     {
       name: "Vicktor Aritonang",
@@ -64,7 +64,7 @@ export default function CoachesHomeSVP() {
       description:
         "Dari awareness ke revenue,  Vicktor telah membantu ratusan brand besar mengubah exposure menjadi hasil bisnis yang nyata.",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/svp-coach-vicktor.webp",
+        "https://cdn.sevenpreneur.com/svp-coach-vicktor.webp",
     },
     {
       name: "Tom Lembong",
@@ -73,7 +73,7 @@ export default function CoachesHomeSVP() {
       description:
         "Berpikir dalam skala global, Tom merupakan sosok yang merancang strategi agar bisnis mampu kompetitif di pasar dunia.",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/svp-coach-tom.webp",
+        "https://cdn.sevenpreneur.com/svp-coach-tom.webp",
     },
   ];
 

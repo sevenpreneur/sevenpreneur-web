@@ -70,7 +70,7 @@ export default function FinalCTACorporateAITrainingSVP() {
       {/* Overlay Decoration */}
       <Image
         className="absolute inset-x-0 bottom-0 w-full h-auto object-cover mix-blend-plus-lighter opacity-50 z-[2]"
-        src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/overlay-curiculum%201.webp"
+        src="https://cdn.sevenpreneur.com/overlay-curiculum%201.webp"
         alt="Overlay Background"
         width={1000}
         height={1000}

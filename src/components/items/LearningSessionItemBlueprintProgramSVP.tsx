@@ -21,33 +21,33 @@ const variantStyles: Record<
     background_color: "bg-[#003399]",
     overlay_color: "bg-[#E74D79]",
     asset_decoration:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/asset-square-primary.svg",
+      "https://cdn.sevenpreneur.com/asset-square-primary.svg",
     image_decoration:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/bg-decoration-primary.svg",
+      "https://cdn.sevenpreneur.com/bg-decoration-primary.svg",
   },
   frameworkSecondary: {
     background_color: "bg-[#0165F6]",
     overlay_color: "bg-[#003399]",
     asset_decoration:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/asset-square-secondary-extra.svg",
+      "https://cdn.sevenpreneur.com/asset-square-secondary-extra.svg",
     image_decoration:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/bg-decoration-secondary.svg",
+      "https://cdn.sevenpreneur.com/bg-decoration-secondary.svg",
   },
   founderSeries: {
     background_color: "bg-[#E74D79]",
     overlay_color: "bg-[#B10032]",
     asset_decoration:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/asset-square-fsos.svg",
+      "https://cdn.sevenpreneur.com/asset-square-fsos.svg",
     image_decoration:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/bg-decoration-fsos.svg",
+      "https://cdn.sevenpreneur.com/bg-decoration-fsos.svg",
   },
   extraordinary: {
     background_color: "bg-black",
     overlay_color: "bg-[#3E3E3E]",
     asset_decoration:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/asset-square-secondary-extra.svg",
+      "https://cdn.sevenpreneur.com/asset-square-secondary-extra.svg",
     image_decoration:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/bg-decoration-extra.svg",
+      "https://cdn.sevenpreneur.com/bg-decoration-extra.svg",
   },
 };
 
@@ -96,7 +96,7 @@ export default function LearningSessionItemBlueprintProgramSVP({
             <Image
               className="flex max-w-[52px] pb-1 opacity-70 lg:max-w-[72px] lg:pb-3 xl:max-w-[92px]"
               src={
-                "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/founder-series-logo.svg"
+                "https://cdn.sevenpreneur.com/founder-series-logo.svg"
               }
               alt="Founder Series Sevenpreneur"
               width={300}
@@ -125,7 +125,7 @@ export default function LearningSessionItemBlueprintProgramSVP({
         <Image
           className="neon-side-top-left absolute flex w-44 top-0 left-0 opacity-50 lg:w-[227px]"
           src={
-            "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//effect-side-neon.webp"
+            "https://cdn.sevenpreneur.com/effect-side-neon.webp"
           }
           alt="Effect Neon Side"
           width={200}

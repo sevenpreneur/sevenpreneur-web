@@ -20,42 +20,42 @@ const fileVariant: Record<
 > = {
   DOCX: {
     fileIcon:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/docx-icon.webp",
+      "https://cdn.sevenpreneur.com/icon/docx-icon.webp",
     fileType: "DOCX",
   },
   XLSX: {
     fileIcon:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/xlsx-icon.webp",
+      "https://cdn.sevenpreneur.com/icon/xlsx-icon.webp",
     fileType: "XLSX",
   },
   PPTX: {
     fileIcon:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/pptx-icon.webp",
+      "https://cdn.sevenpreneur.com/icon/pptx-icon.webp",
     fileType: "PPTX",
   },
   FILE: {
     fileIcon:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/drive-icon.webp",
+      "https://cdn.sevenpreneur.com/icon/drive-icon.webp",
     fileType: "DRIVE FILE",
   },
   FIGMADESIGN: {
     fileIcon:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/figma-icon.webp",
+      "https://cdn.sevenpreneur.com/icon/figma-icon.webp",
     fileType: "FIGMA DESIGN",
   },
   FIGJAM: {
     fileIcon:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/figma-icon.webp",
+      "https://cdn.sevenpreneur.com/icon/figma-icon.webp",
     fileType: "FIGMA JAM",
   },
   PDF: {
     fileIcon:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//pdf-icon.webp",
+      "https://cdn.sevenpreneur.com/pdf-icon.webp",
     fileType: "PDF",
   },
   UNKNOWN: {
     fileIcon:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/unknown-file-icon.webp",
+      "https://cdn.sevenpreneur.com/icon/unknown-file-icon.webp",
     fileType: "UNKNOWN FORMAT",
   },
 };

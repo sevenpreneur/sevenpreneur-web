@@ -55,7 +55,7 @@ export default function EventDetailsSVP(props: EventDetailsSVPProps) {
                 className="object-cover w-full h-full"
                 src={
                   props.eventImage ||
-                  "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/empty-icon.svg"
+                  "https://cdn.sevenpreneur.com/icon/empty-icon.svg"
                 }
                 alt={props.eventName}
                 width={1200}

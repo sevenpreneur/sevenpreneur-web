@@ -21,7 +21,7 @@ export default async function AICOGSPricesCalculatorLMS() {
       sessionUserName={userData.full_name}
       sessionUserAvatar={
         userData.avatar ||
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+        "https://cdn.sevenpreneur.com/default-avatar.svg.png"
       }
       sessionUserRole={userData.role_id}
     />

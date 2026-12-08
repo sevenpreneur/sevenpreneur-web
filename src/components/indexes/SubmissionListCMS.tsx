@@ -180,7 +180,7 @@ export default function SubmissionListCMS(props: SubmissionListCMSProps) {
                                   className="object-cover w-full h-full"
                                   src={
                                     post.avatar ||
-                                    "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//default-avatar.svg.png"
+                                    "https://cdn.sevenpreneur.com/default-avatar.svg.png"
                                   }
                                   alt={`Image ${post.full_name}`}
                                   width={300}

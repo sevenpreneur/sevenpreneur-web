@@ -71,7 +71,7 @@ export default function CheckOutAttendanceLMS(
           <div className="size-11 aspect-square bg-card-bg p-1 border border-dashboard-border shrink-0 rounded-lg overflow-hidden">
             <Image
               className="object-cover w-full h-full"
-              src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/clock-icon.svg"
+              src="https://cdn.sevenpreneur.com/icon/clock-icon.svg"
               alt="Check Out"
               width={400}
               height={400}

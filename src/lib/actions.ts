@@ -880,7 +880,7 @@ export async function GenerateAIPriceStrategy(
 //       firstName: "Akmal",
 //       cohortName: "Sevenprneuer Business Blueprint Program Batch 8",
 //       cohortImage:
-//         "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/cohorts/1775832454007.webp",
+//         "https://cdn.sevenpreneur.com/cohorts/1775832454007.webp",
 //       sessionName: "Day 7. Business Skills",
 //       sessionPlace: "Zoom",
 //       sessionDate: "Rabu, 24 Mei 2026 - Pukul 22.00 WIB",

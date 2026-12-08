@@ -15,21 +15,21 @@ export const variantStyles: Record<
     message:
       "You haven't made any transactions yet. Once you do, they'll show up right here—neat and organized.",
     image:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur//no-transactions.svg",
+      "https://cdn.sevenpreneur.com/no-transactions.svg",
   },
   COHORT: {
     title: "This Class Is Sold Out",
     message:
       "All available slots for this class have been filled. New sessions will be available soon.",
     image:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/unavailable-product.svg",
+      "https://cdn.sevenpreneur.com/unavailable-product.svg",
   },
   EVENT: {
     title: "Tickets Are Sold Out",
     message:
       "All tickets for this event have been sold. Please check back for future events.",
     image:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/unavailable-product.svg",
+      "https://cdn.sevenpreneur.com/unavailable-product.svg",
   },
 };
 

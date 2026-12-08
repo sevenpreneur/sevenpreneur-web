@@ -13,7 +13,7 @@ export default function PartnerLogosRestart25() {
           <Image
             className="object-contain w-full h-full"
             src={
-              "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sponsor-restart/brand-partner.png"
+              "https://cdn.sevenpreneur.com/sponsor-restart/brand-partner.png"
             }
             alt="Brand Partner Logo"
             width={500}
@@ -31,7 +31,7 @@ export default function PartnerLogosRestart25() {
           <Image
             className="object-contain w-full h-full"
             src={
-              "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sponsor-restart/media-partner.png"
+              "https://cdn.sevenpreneur.com/sponsor-restart/media-partner.png"
             }
             alt="Media Partner Logo"
             width={500}

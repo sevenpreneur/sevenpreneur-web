@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     siteName: "Sevenpreneur",
     images: [
       {
-        url: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/meta-og-image-sevenpreneur-1.webp",
+        url: "https://cdn.sevenpreneur.com/meta-og-image-sevenpreneur-1.webp",
         width: 1200,
         height: 630,
       },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Baca kebijakan privasi Sevenpreneur untuk memahami bagaimana data Anda dikelola dan dilindungi.",
     images:
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/meta-og-image-sevenpreneur-1.webp",
+      "https://cdn.sevenpreneur.com/meta-og-image-sevenpreneur-1.webp",
   },
   robots: {
     index: false,

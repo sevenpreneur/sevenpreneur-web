@@ -86,7 +86,7 @@ export default function LearningDetailsTabsMobileLMS(
     learningPlaceIcon = conferenceIcon;
   } else {
     learningPlaceIcon =
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/gmaps-icon.png";
+      "https://cdn.sevenpreneur.com/icon/gmaps-icon.png";
   }
 
   // Checking overflow for show more button
@@ -267,13 +267,13 @@ export default function LearningDetailsTabsMobileLMS(
                       sessionUserName={props.sessionUserName}
                       sessionUserAvatar={
                         props.sessionUserAvatar ||
-                        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+                        "https://cdn.sevenpreneur.com/default-avatar.svg.png"
                       }
                       discussionStarterId={post.id}
                       discussionStarterAuthorName={post.full_name}
                       discussionStarterAuthorAvatar={
                         post.avatar ||
-                        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+                        "https://cdn.sevenpreneur.com/default-avatar.svg.png"
                       }
                       discussionStarterMessage={post.message}
                       discussionStarterTotalReplies={post.reply_count}

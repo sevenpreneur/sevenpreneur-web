@@ -20,7 +20,7 @@ export default function ChatResponseMarkdown(props: ChatResponseMarkdownProps) {
         <Image
           className="object-cover w-full h-full"
           src={
-            "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-sevenpreneur-square.svg"
+            "https://cdn.sevenpreneur.com/logo-sevenpreneur-square.svg"
           }
           alt="Sevenpreneur AI"
           width={100}

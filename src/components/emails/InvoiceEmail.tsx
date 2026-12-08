@@ -22,7 +22,7 @@ dayjs.extend(timezone);
 dayjs.locale("id");
 
 const LOGO_URL =
-  "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-sevenpreneur-main.png";
+  "https://cdn.sevenpreneur.com/logo-sevenpreneur-main.png";
 
 const LMS_URL_LABEL = "agora.sevenpreneur.com";
 const LMS_URL_HREF = "https://agora.sevenpreneur.com";
@@ -31,25 +31,25 @@ const SOCIAL = [
   {
     label: "LinkedIn",
     href: "https://www.linkedin.com/company/sevenpreneur/",
-    img: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-linkedin-white.svg",
+    img: "https://cdn.sevenpreneur.com/logo-linkedin-white.svg",
     bg: "#0a66c2",
   },
   {
     label: "Facebook",
     href: "https://www.facebook.com/profile.php?id=61576691453951",
-    img: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-facebook-white.svg",
+    img: "https://cdn.sevenpreneur.com/logo-facebook-white.svg",
     bg: "#1877f2",
   },
   {
     label: "Instagram",
     href: "https://www.instagram.com/7preneur/",
-    img: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-instagram-white.svg",
+    img: "https://cdn.sevenpreneur.com/logo-instagram-white.svg",
     bg: "#e4405f",
   },
   {
     label: "Threads",
     href: "https://www.threads.com/@7preneur",
-    img: "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-threads-white.svg",
+    img: "https://cdn.sevenpreneur.com/logo-threads-white.svg",
     bg: "#000000",
   },
 ];

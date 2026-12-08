@@ -65,7 +65,7 @@ export default function AppLoginContainer() {
         <Image
           className="flex max-w-[90px] lg:hidden"
           src={
-            "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-sevenpreneur-square-outline.webp"
+            "https://cdn.sevenpreneur.com/logo-sevenpreneur-square-outline.webp"
           }
           alt="Logo Sevenpreneur"
           width={300}
@@ -74,7 +74,7 @@ export default function AppLoginContainer() {
         <Image
           className="hidden max-w-[140px] lg:flex"
           src={
-            "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-sevenpreneur-square-blue.webp"
+            "https://cdn.sevenpreneur.com/logo-sevenpreneur-square-blue.webp"
           }
           alt="Logo Sevenpreneur"
           width={300}

@@ -73,7 +73,7 @@ export default function LearningListCMS({
               }
               learningSessionEducatorAvatar={
                 post.speaker?.avatar ||
-                "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+                "https://cdn.sevenpreneur.com/default-avatar.svg.png"
               }
               learningSessionDate={post.meeting_date}
               attendanceCount={post.check_in_count}

@@ -20,17 +20,17 @@ export default function AICompetitorItemLMS(props: AICompetitorItemLMSProps) {
 
   if (props.leaderboardIndex === 1) {
     leaderboardIcon =
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/medal-gold.png";
+      "https://cdn.sevenpreneur.com/medal-gold.png";
     containerBg =
       "bg-linear-to-r from-0% from-[#FEF9EB] via-40% via-[#FCF3D6] to-100% to-white dark:from-[#2a2208] dark:via-[#1e1a06] dark:to-card-bg";
   } else if (props.leaderboardIndex === 2) {
     leaderboardIcon =
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/medal-silver.png";
+      "https://cdn.sevenpreneur.com/medal-silver.png";
     containerBg =
       "bg-linear-to-r from-0% from-[#F3F3F3] via-40% via-[#F3F3F3] to-100% to-white dark:from-[#1e1e1e] dark:via-[#1e1e1e] dark:to-card-bg";
   } else if (props.leaderboardIndex === 3) {
     leaderboardIcon =
-      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/medal-bronze.png";
+      "https://cdn.sevenpreneur.com/medal-bronze.png";
     containerBg =
       "bg-linear-to-r from-0% from-[#ECE3D4] via-40% via-[#F7F3ED] to-100% to-white dark:from-[#221a0e] dark:via-[#1a1510] dark:to-card-bg";
   }

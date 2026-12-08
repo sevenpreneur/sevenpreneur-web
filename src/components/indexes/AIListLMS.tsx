@@ -97,7 +97,7 @@ export default function AIListLMS({
           <Image
             className="object-cover w-full h-full"
             src={
-              "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/open-ai-logo.svg"
+              "https://cdn.sevenpreneur.com/open-ai-logo.svg"
             }
             alt="Logo Open AI"
             width={300}

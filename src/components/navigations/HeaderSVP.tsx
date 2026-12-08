@@ -141,7 +141,7 @@ export default function HeaderSVP(props: HeaderSVPProps) {
                     <AvatarBadgeSVP
                       userAvatar={
                         props.userAvatar ||
-                        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+                        "https://cdn.sevenpreneur.com/default-avatar.svg.png"
                       }
                       userName={nickName || "User"}
                       userRole={props.userRole}
@@ -188,7 +188,7 @@ export default function HeaderSVP(props: HeaderSVPProps) {
           userName={props.userName || "User"}
           userAvatar={
             props.userAvatar ||
-            "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+            "https://cdn.sevenpreneur.com/default-avatar.svg.png"
           }
           userEmail={props.userEmail || "-"}
           isOpen={mobileMenuOpen}

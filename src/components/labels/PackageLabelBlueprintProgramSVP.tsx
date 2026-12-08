@@ -48,7 +48,7 @@ export default function PackageLabelBlueprintProgramSVP({
           >
             <Image
               src={
-                "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/label-icon-vip.svg"
+                "https://cdn.sevenpreneur.com/label-icon-vip.svg"
               }
               alt="Icon"
               width={400}

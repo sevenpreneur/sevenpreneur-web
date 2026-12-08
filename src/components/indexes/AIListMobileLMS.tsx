@@ -65,7 +65,7 @@ export default function AIListMobileLMS({
         <div className="logo-open-ai w-[70px]">
           <Image
             className="object-cover w-full h-full"
-            src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/open-ai-logo.svg"
+            src="https://cdn.sevenpreneur.com/open-ai-logo.svg"
             alt="Logo Open AI"
             width={300}
             height={300}

@@ -371,7 +371,7 @@ export default function WhatsappConvsCMS(props: WhatsappConvsCMSProps) {
                   <Image
                     className="object-cover w-full h-full"
                     src={
-                      "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sales-illustration.svg"
+                      "https://cdn.sevenpreneur.com/sales-illustration.svg"
                     }
                     alt="chat-cms"
                     width={500}

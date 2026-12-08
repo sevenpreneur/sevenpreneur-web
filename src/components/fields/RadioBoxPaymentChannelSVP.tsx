@@ -26,7 +26,7 @@ export default function RadioBoxPaymentChannelSVP({
             className="object-cover w-full h-full"
             src={
               paymentIcon ||
-              "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/payment-icon/payment-bsi.svg"
+              "https://cdn.sevenpreneur.com/payment-icon/payment-bsi.svg"
             }
             alt="Icon Payment"
             width={100}

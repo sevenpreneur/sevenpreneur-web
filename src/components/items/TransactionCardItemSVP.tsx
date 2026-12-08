@@ -85,7 +85,7 @@ export default function TransactionCardItemSVP({
 
   // Product Conditional Rendering
   let productImage =
-    "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/empty-icon.svg";
+    "https://cdn.sevenpreneur.com/icon/empty-icon.svg";
   if (isCohort && cohortImage) {
     productImage = cohortImage;
   } else if (isEvent && eventImage) {

@@ -575,7 +575,7 @@ export default function CheckoutEventFormMobileSVP({
               <Image
                 className="object-cover w-full h-full"
                 src={
-                  "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/icon/safety-payment-icon.svg"
+                  "https://cdn.sevenpreneur.com/icon/safety-payment-icon.svg"
                 }
                 alt="Xendit"
                 width={100}

@@ -13,7 +13,7 @@ export default function LearningListBlueprintSVP() {
       session_educator: "Raymond Chin",
       session_educator_title: "Founder Sevenpreneur",
       session_educator_avatar:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sbbp-speakers-raymond.webp",
+        "https://cdn.sevenpreneur.com/sbbp-speakers-raymond.webp",
       session_variant: "frameworkPrimary",
     },
     {
@@ -24,7 +24,7 @@ export default function LearningListBlueprintSVP() {
       session_educator: "Stephanie Regina",
       session_educator_title: "Founder & CEO - Haloka Group",
       session_educator_avatar:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sbbp-speakers-stephanie.webp",
+        "https://cdn.sevenpreneur.com/sbbp-speakers-stephanie.webp",
       session_variant: "founderSeries",
     },
     {
@@ -35,7 +35,7 @@ export default function LearningListBlueprintSVP() {
       session_educator: "Rivan Wijaya",
       session_educator_title: "Director at Nielsen",
       session_educator_avatar:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sbbp-speakers-rivan.webp",
+        "https://cdn.sevenpreneur.com/sbbp-speakers-rivan.webp",
       session_variant: "frameworkSecondary",
     },
     {
@@ -46,7 +46,7 @@ export default function LearningListBlueprintSVP() {
       session_educator: "Zaky Muhammad Syah",
       session_educator_title: "CEO Dibimbing & Cakrawala University",
       session_educator_avatar:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sbbp-speakers-zaky.webp",
+        "https://cdn.sevenpreneur.com/sbbp-speakers-zaky.webp",
       session_variant: "frameworkPrimary",
     },
     {
@@ -57,7 +57,7 @@ export default function LearningListBlueprintSVP() {
       session_educator: "Vicktor Aritonang",
       session_educator_title: "CEO SSPACE Media",
       session_educator_avatar:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sbbp-speakers-vicktor.webp",
+        "https://cdn.sevenpreneur.com/sbbp-speakers-vicktor.webp",
       session_variant: "frameworkSecondary",
     },
     {
@@ -67,7 +67,7 @@ export default function LearningListBlueprintSVP() {
       session_educator: "Adythia Pratama",
       session_educator_title: "Guerilla Marketing Specialist",
       session_educator_avatar:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sbbp-speakers-adythia.webp",
+        "https://cdn.sevenpreneur.com/sbbp-speakers-adythia.webp",
       session_variant: "founderSeries",
     },
     {
@@ -78,7 +78,7 @@ export default function LearningListBlueprintSVP() {
       session_educator: "Berry Boen",
       session_educator_title: "Operational Director Datascrip Indonesia",
       session_educator_avatar:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sbbp-speakers-berry-boen.webp",
+        "https://cdn.sevenpreneur.com/sbbp-speakers-berry-boen.webp",
       session_variant: "frameworkSecondary",
     },
     {
@@ -89,7 +89,7 @@ export default function LearningListBlueprintSVP() {
       session_educator: "Krisna Herdiana",
       session_educator_title: "Founding Partner of HnG Consulting",
       session_educator_avatar:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sbbp-speakers-krisna.webp",
+        "https://cdn.sevenpreneur.com/sbbp-speakers-krisna.webp",
       session_variant: "frameworkPrimary",
     },
     {
@@ -100,7 +100,7 @@ export default function LearningListBlueprintSVP() {
       session_educator: "Raymond Chin",
       session_educator_title: "Founder Sevenpreneur",
       session_educator_avatar:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sbbp-speakers-raymond.webp",
+        "https://cdn.sevenpreneur.com/sbbp-speakers-raymond.webp",
       session_variant: "frameworkSecondary",
     },
     {
@@ -110,7 +110,7 @@ export default function LearningListBlueprintSVP() {
       session_educator: "Suwandi Soh",
       session_educator_title: "CEO of Mekari",
       session_educator_avatar:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sbbp-speakers-suwandi.webp",
+        "https://cdn.sevenpreneur.com/sbbp-speakers-suwandi.webp",
       session_variant: "extraordinary",
     },
     {
@@ -120,7 +120,7 @@ export default function LearningListBlueprintSVP() {
       session_educator: "Ferry Irwandi",
       session_educator_title: "Influencer & Founder of Malaka",
       session_educator_avatar:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sbbp-speakers-ferry.webp",
+        "https://cdn.sevenpreneur.com/sbbp-speakers-ferry.webp",
       session_variant: "extraordinary",
     },
     {
@@ -131,7 +131,7 @@ export default function LearningListBlueprintSVP() {
       session_educator: "Sigit Djokosoetono",
       session_educator_title: "Deputy CEO of Bluebird",
       session_educator_avatar:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/sbbp-speakers-sigit%20(1).webp",
+        "https://cdn.sevenpreneur.com/sbbp-speakers-sigit%20(1).webp",
       session_variant: "extraordinary",
     },
   ];
@@ -174,7 +174,7 @@ export default function LearningListBlueprintSVP() {
         <Image
           className="w-full h-auto object-cover mix-blend-plus-lighter"
           src={
-            "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/overlay-curiculum%201.webp"
+            "https://cdn.sevenpreneur.com/overlay-curiculum%201.webp"
           }
           alt="Overlay Background"
           width={1000}

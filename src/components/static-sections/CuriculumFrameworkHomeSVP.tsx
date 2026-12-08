@@ -67,7 +67,7 @@ export default function CuriculumFrameworkHomeSVP() {
                 <Image
                   className="w-full h-full object-cover"
                   src={
-                    "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-sevenpreneur-square-blue.webp"
+                    "https://cdn.sevenpreneur.com/logo-sevenpreneur-square-blue.webp"
                   }
                   alt="logo-sevenpreneur"
                   width={100}

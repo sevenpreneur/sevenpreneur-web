@@ -8,28 +8,28 @@ export default function ProductsHomeSVP() {
       desc: "Program pembelajaran bisnis intensif dalam 10–14 sesi untuk memulai atau scale-up bisnis.",
       path: "/cohorts/sevenpreneur-business-blueprint-program",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/product-sbbp.webp",
+        "https://cdn.sevenpreneur.com/product-sbbp.webp",
     },
     {
       name: "RE:START Conference",
       desc: "Annual business conference yang membantu bisnis me-reset strategi melalui sesi insight-driven, pembahasan tren masa depan, dan studi kasus.",
       path: "/events/restart-conference",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/product-restart.webp",
+        "https://cdn.sevenpreneur.com/product-restart.webp",
     },
     {
       name: "Community Event",
       desc: "Networking strategis untuk menjaring, mengembangkan, dan menghubungkan entrepreneur potensial.",
       path: "/events/sevenpreneur-business-networking/1",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/product-community.webp",
+        "https://cdn.sevenpreneur.com/product-community.webp",
     },
     {
       name: "Video Series",
       desc: "Video on-demand untuk belajar bisnis kapan saja, di mana saja, tanpa batasan waktu.",
       path: "/playlists/playlists/restart-conference-2025/1",
       image:
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/product-vod.webp",
+        "https://cdn.sevenpreneur.com/product-vod.webp",
     },
   ];
   return (

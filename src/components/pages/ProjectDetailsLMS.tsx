@@ -320,7 +320,7 @@ export default function ProjectDetailsLMS(props: ProjectDetailsLMS) {
                       <Image
                         className="object-cover w-full h-full"
                         src={
-                          "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/logo-sevenpreneur-square.svg"
+                          "https://cdn.sevenpreneur.com/logo-sevenpreneur-square.svg"
                         }
                         alt="Comment Author"
                         width={200}

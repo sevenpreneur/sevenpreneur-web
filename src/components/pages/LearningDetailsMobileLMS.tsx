@@ -98,7 +98,7 @@ export default function LearningDetailsMobileLMS(
       <div className="hero-learning-session relative flex flex-col w-full aspect-[16/7] overflow-hidden">
         <Image
           className="hero-background-session object-cover w-full h-full scale-125"
-          src="https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/bg-learning-mob%20(1).webp"
+          src="https://cdn.sevenpreneur.com/bg-learning-mob%20(1).webp"
           alt="Session Details"
           width={400}
           height={400}

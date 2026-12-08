@@ -64,7 +64,7 @@ export default async function LearningsDetailsPageLMS({
       sessionUserName={userData.full_name}
       sessionUserAvatar={
         userData.avatar ||
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+        "https://cdn.sevenpreneur.com/default-avatar.svg.png"
       }
       sessionUserRole={userData.role_id}
       learningSessionId={learningDetails.id}
@@ -82,7 +82,7 @@ export default async function LearningsDetailsPageLMS({
       }
       learningEducatorAvatar={
         learningDetails.speaker?.avatar ||
-        "https://tskubmriuclmbcfmaiur.supabase.co/storage/v1/object/public/sevenpreneur/default-avatar.svg.png"
+        "https://cdn.sevenpreneur.com/default-avatar.svg.png"
       }
       learningRecordingYoutube={learningDetails.recording_url || ""}
       learningRecordingBunny={learningDetails.external_video_id || ""}

@@ -1,4 +1,5 @@
 "use client";
+import { isStorageUrl } from "@/lib/cdn";
 import { Switch } from "@/components/ui/switch";
 import { StatusType } from "@/lib/app-types";
 import { trpc } from "@/trpc/client";
@@ -58,7 +59,7 @@ export default function EditMaterialFormCMS(props: EditMaterialFormCMSProps) {
   useEffect(() => {
     if (!initialDataMaterial) return;
     const url = initialDataMaterial.material.document_url || "";
-    const isSupabaseFile = url.includes("supabase.co");
+    const isStorageFile = isStorageUrl(url);
 
     // Set form data (including URL, which was getting cleared before)
     setFormData({
@@ -69,7 +70,7 @@ export default function EditMaterialFormCMS(props: EditMaterialFormCMSProps) {
     });
 
     // Set upload method (auto-select radio)
-    setSelectedUploadMethod(isSupabaseFile ? "upload" : "attach");
+    setSelectedUploadMethod(isStorageFile ? "upload" : "attach");
     setHasInitializedUploadMethod(true);
   }, [initialDataMaterial]);
 
