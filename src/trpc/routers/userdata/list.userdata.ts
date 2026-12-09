@@ -8,6 +8,7 @@ import {
   stringNotBlank,
 } from "@/trpc/utils/validation";
 import z from "zod";
+import { Prisma, type User } from "@prisma/client";
 
 export const listUserData = {
   users: roleBasedProcedure([
@@ -61,46 +62,39 @@ export const listUserData = {
         })
       );
 
-      const roleOrder: Record<string, number> = {
-        "Super Admin": 1,
-        Administrator: 2,
-        Marketer: 3,
-        "Class Manager": 4,
-        Educator: 5,
-        "General User": 6,
-      };
-
-      const allMatchingUsers = await opts.ctx.prisma.user.findMany({
-        include: { role: true },
-        where: whereClause,
-      });
-
-      allMatchingUsers.sort((a, b) => {
-        const ra = roleOrder[a.role.name] ?? 99;
-        const rb = roleOrder[b.role.name] ?? 99;
-        if (ra !== rb) return ra - rb;
-        return a.full_name.localeCompare(b.full_name);
-      });
-
-      const skip = paging.prisma.skip ?? 0;
-      const take = paging.prisma.take;
-      const userList =
-        take === undefined
-          ? allMatchingUsers
-          : allMatchingUsers.slice(skip, skip + take);
-      const returnedList = userList.map((entry) => {
-        return {
-          id: entry.id,
-          full_name: entry.full_name,
-          email: entry.email,
-          avatar: entry.avatar,
-          role_id: entry.role_id,
-          role_name: entry.role.name,
-          status: entry.status,
-          created_at: entry.created_at,
-          last_login: entry.last_login,
-        };
-      });
+      // Sort and paginate inside Postgres. Fetching the whole user table before
+      // slicing a page transfers thousands of unused profiles per request.
+      const roleFilter = opts.input.role_ids
+        ? Prisma.sql`AND u.role_id IN (${Prisma.join(opts.input.role_ids)})`
+        : Prisma.empty;
+      const keywordFilter = opts.input.keyword !== undefined
+        ? Prisma.sql`AND (u.full_name ILIKE ${`%${opts.input.keyword}%`} OR u.email ILIKE ${`%${opts.input.keyword}%`})`
+        : Prisma.empty;
+      const pagination = paging.prisma.take !== undefined
+        ? Prisma.sql`LIMIT ${paging.prisma.take} OFFSET ${paging.prisma.skip ?? 0}`
+        : Prisma.empty;
+      type UserListItem = Pick<User,
+        "id" | "full_name" | "email" | "avatar" | "role_id" |
+        "status" | "created_at" | "last_login"
+      > & { role_name: string };
+      const returnedList = await opts.ctx.prisma.$queryRaw<UserListItem[]>`
+        SELECT u.id, u.full_name, u.email, u.avatar, u.role_id,
+          r.name AS role_name, upper(u.status::text) AS status,
+          u.created_at, u.last_login
+        FROM public.users u
+        JOIN public.roles r ON r.id = u.role_id
+        WHERE u.deleted_at IS NULL ${roleFilter} ${keywordFilter}
+        ORDER BY CASE r.name
+          WHEN 'Super Admin' THEN 1
+          WHEN 'Administrator' THEN 2
+          WHEN 'Marketer' THEN 3
+          WHEN 'Class Manager' THEN 4
+          WHEN 'Educator' THEN 5
+          WHEN 'General User' THEN 6
+          ELSE 99 END,
+          u.full_name COLLATE "en-US-x-icu", u.id
+        ${pagination}
+      `;
 
       const returnedMetapaging = {
         ...paging.metapaging,

@@ -908,6 +908,8 @@ model WAChat {
   conv_read    WAConversation[] @relation("last_read")
   replies      WAChat[]         @relation("reply")
 
+  @@index([conv_id, created_at(sort: Desc)], map: "wa_chats_conv_created_idx")
+  @@index([conv_id, direction, created_at(sort: Desc)], map: "wa_chats_conv_direction_created_idx")
   @@map("wa_chats")
 }
 

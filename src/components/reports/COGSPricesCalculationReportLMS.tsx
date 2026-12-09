@@ -1,4 +1,5 @@
 "use client";
+import { aiResultPollInterval } from "@/lib/ai-result-polling";
 import { ChevronLeft, Loader2 } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -41,7 +42,6 @@ export default function COGSPricesCalculationReportLMS(
   props: COGSPricesCalculationReportLMSProps
 ) {
   const router = useRouter();
-  const [intervalMs, setIntervalMs] = useState<number | false>(2000);
   const [selectedPrice, setSelectedPrice] = useState<AIPriceType | null>(null);
   const [profitTarget, setProfitTarget] = useState(10000000);
   const [volumeProduction, setVolumeProduction] = useState(
@@ -146,18 +146,18 @@ export default function COGSPricesCalculationReportLMS(
   const { data } = trpc.read.ai.pricingStrategy.useQuery(
     { id: props.resultId },
     {
-      refetchInterval: intervalMs,
-      enabled: !!props.sessionToken,
+      refetchInterval: aiResultPollInterval,
+      refetchIntervalInBackground: false,
+      enabled: !!props.sessionToken && !props.resultStatus,
     }
   );
   const isDoneResult = data?.result.is_done;
 
   useEffect(() => {
-    if (isDoneResult) {
+    if (isDoneResult && !props.resultStatus) {
       router.refresh();
-      queueMicrotask(() => setIntervalMs(false));
     }
-  }, [isDoneResult, router]);
+  }, [isDoneResult, props.resultStatus, router]);
 
   const mobileHeader = (
     <div className="sticky top-0 z-40 flex items-center gap-3 px-4 py-4 bg-dashboard-bg border-b border-dashboard-border">

@@ -144,9 +144,7 @@ AND wa_conversations.handler_id = ${opts.input.handler_id}::uuid`;
       // Paginate first, then compute per-conversation aggregates via LATERAL so they run once per returned row.
       const conversationList = await opts.ctx.prisma.$queryRaw<WAConvItem[]>`
 WITH paged AS (
-  SELECT *
-  FROM (
-    SELECT DISTINCT ON (wa_conversations.id)
+    SELECT
       wa_conversations.id, wa_conversations.full_name, wa_conversations.phone_number,
       wa_conversations.lead_status, wa_conversations.mode, wa_conversations.handler_id,
       wa_conversations.user_id, wa_conversations.last_read_id,
@@ -154,12 +152,16 @@ WITH paged AS (
       wa_chats.status AS last_message_status, wa_chats.type AS last_message_type,
       wa_chats.direction AS last_message_direction
     FROM wa_conversations
-      LEFT JOIN wa_chats ON wa_conversations.id = wa_chats.conv_id
+      LEFT JOIN LATERAL (
+        SELECT message, created_at, status, type, direction
+        FROM wa_chats
+        WHERE conv_id = wa_conversations.id
+        ORDER BY created_at DESC
+        LIMIT 1
+      ) AS wa_chats ON TRUE
       LEFT JOIN users ON wa_conversations.user_id = users.id
     ${whereClauseSql}
-    ORDER BY wa_conversations.id, wa_chats.created_at DESC
-  ) AS distinct_convs
-  ORDER BY last_message_at DESC
+  ORDER BY wa_chats.created_at DESC
   ${limitOffsetSql}
 )
 SELECT

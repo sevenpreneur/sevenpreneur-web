@@ -1,14 +1,17 @@
 import { STATUS_OK } from "@/lib/status_code";
 import { loggedInProcedure } from "@/trpc/init";
 import { stringNotBlank } from "@/trpc/utils/validation";
-import { StatusEnum } from "@prisma/client";
+import {
+  getCachedIndustries,
+  getCachedPaymentChannels,
+  getCachedPhoneCountryCodes,
+  getCachedRoles,
+} from "@/lib/cached-reference-data";
 import z from "zod";
 
 export const listLookup = {
-  roles: loggedInProcedure.query(async (opts) => {
-    const roleList = await opts.ctx.prisma.role.findMany({
-      orderBy: [{ id: "asc" }],
-    });
+  roles: loggedInProcedure.query(async () => {
+    const roleList = await getCachedRoles();
     const returnedList = roleList.map((entry) => {
       return {
         id: entry.id,
@@ -22,10 +25,8 @@ export const listLookup = {
     };
   }),
 
-  industries: loggedInProcedure.query(async (opts) => {
-    const industryList = await opts.ctx.prisma.industry.findMany({
-      orderBy: [{ industry_name: "asc" }, { id: "asc" }],
-    });
+  industries: loggedInProcedure.query(async () => {
+    const industryList = await getCachedIndustries();
     const returnedList = industryList.map((entry) => {
       return {
         id: entry.id,
@@ -39,8 +40,8 @@ export const listLookup = {
     };
   }),
 
-  phoneCountryCodes: loggedInProcedure.query(async (opts) => {
-    const codeList = await opts.ctx.prisma.phoneCountryCode.findMany();
+  phoneCountryCodes: loggedInProcedure.query(async () => {
+    const codeList = await getCachedPhoneCountryCodes();
     const returnedList = codeList.map((entry) => {
       return {
         id: entry.id,
@@ -60,12 +61,7 @@ export const listLookup = {
   paymentChannels: loggedInProcedure
     .input(z.object({ method: stringNotBlank().optional() }).optional())
     .query(async (opts) => {
-      const channelList = await opts.ctx.prisma.paymentChannel.findMany({
-        where: {
-          method: opts.input?.method,
-          status: StatusEnum.ACTIVE,
-        },
-      });
+      const channelList = await getCachedPaymentChannels(opts.input?.method);
       return {
         code: STATUS_OK,
         message: "Success",

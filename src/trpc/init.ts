@@ -2,6 +2,17 @@ import { Optional } from "@/lib/optional-type";
 import GetPrismaClient from "@/lib/prisma";
 import { initTRPC, TRPCError } from "@trpc/server";
 import { headers } from "next/headers";
+import { cache } from "react";
+
+// Deduplicate session reads within one server render. Auth stays fresh across
+// requests; session tokens and user permissions never enter a shared cache.
+const getUserFromSessionToken = cache(async (sessionToken: string) => {
+  const tokenObj = await GetPrismaClient().token.findUnique({
+    select: { user: { include: { role: true } } },
+    where: { token: sessionToken },
+  });
+  return tokenObj?.user ?? null;
+});
 
 export type createTRPCContextOptions = {
   secretKey: string;
@@ -23,26 +34,6 @@ export async function createTRPCContext(
     }
 
     return authHeader.substring(7);
-  }
-
-  async function getUserFromSessionToken(sessionToken: string) {
-    const tokenObj = await prisma.token.findUnique({
-      include: {
-        user: {
-          include: {
-            role: true,
-          },
-        },
-      },
-      where: {
-        token: sessionToken,
-      },
-    });
-    if (!tokenObj) {
-      return null;
-    }
-
-    return tokenObj.user;
   }
 
   const sessionToken =

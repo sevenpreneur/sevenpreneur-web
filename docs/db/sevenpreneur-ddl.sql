@@ -1222,6 +1222,10 @@ CREATE UNIQUE INDEX ads_ticker_one_row_only ON ads_ticker ((TRUE));
 
 CREATE UNIQUE INDEX ads_interstitial_one_row_only ON ads_interstitial ((TRUE));
 
+-- WhatsApp chat lookup, latest message, and unread counts
+CREATE INDEX wa_chats_conv_created_idx ON wa_chats (conv_id, created_at DESC);
+CREATE INDEX wa_chats_conv_direction_created_idx ON wa_chats (conv_id, direction, created_at DESC);
+
 --------------------------------
 -- Other Table Configurations --
 --------------------------------

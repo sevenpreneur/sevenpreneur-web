@@ -1,4 +1,5 @@
 "use client";
+import { aiResultPollInterval } from "@/lib/ai-result-polling";
 import { markdownToHtml } from "@/lib/markdown-to-html";
 import { setSessionToken, trpc } from "@/trpc/client";
 import {
@@ -9,7 +10,7 @@ import { Gauge, gaugeClasses } from "@mui/x-charts";
 import { ChevronLeft, Loader2, Minus, TrendingDown, TrendingUp } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ReactNode, useEffect, useState } from "react";
+import { ReactNode, useEffect } from "react";
 import { AvatarBadgeLMSProps } from "../buttons/AvatarBadgeLMS";
 import AICitationLMS, { SourcesArticle } from "../items/AICitationLMS";
 import AISegmentItemLMS from "../items/AISegmentItemLMS";
@@ -127,7 +128,6 @@ export default function IdeaValidationReportLMS(
   props: IdeaValidationReportLMSProps
 ) {
   const router = useRouter();
-  const [intervalMs, setIntervalMs] = useState<number | false>(2000);
 
   useEffect(() => {
     if (props.sessionToken) {
@@ -138,18 +138,18 @@ export default function IdeaValidationReportLMS(
   const { data } = trpc.read.ai.ideaValidation.useQuery(
     { id: props.resultId },
     {
-      refetchInterval: intervalMs,
-      enabled: !!props.sessionToken,
+      refetchInterval: aiResultPollInterval,
+      refetchIntervalInBackground: false,
+      enabled: !!props.sessionToken && !props.resultStatus,
     }
   );
   const isDoneResult = data?.result.is_done;
 
   useEffect(() => {
-    if (isDoneResult) {
+    if (isDoneResult && !props.resultStatus) {
       router.refresh();
-      queueMicrotask(() => setIntervalMs(false));
     }
-  }, [isDoneResult, router]);
+  }, [isDoneResult, props.resultStatus, router]);
 
   let problemScoreDesc;
   if (props.problemFitScore >= 75) {

@@ -1,4 +1,5 @@
 import { STATUS_OK } from "@/lib/status_code";
+import { invalidateAdCache } from "@/lib/cached-reference-data";
 import { roleBasedProcedure } from "@/trpc/init";
 import { checkUpdateResult } from "@/trpc/utils/errors";
 import {
@@ -47,6 +48,7 @@ export const updateAdv = {
         "interstitial ads",
         "interstitial"
       );
+      invalidateAdCache("interstitial");
       return {
         code: STATUS_OK,
         message: "Success",
@@ -82,6 +84,7 @@ export const updateAdv = {
         },
       });
       await checkUpdateResult(updatedTicker.length, "ticker", "tickers");
+      invalidateAdCache("ticker");
       return {
         code: STATUS_OK,
         message: "Success",

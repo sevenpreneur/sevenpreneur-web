@@ -1,4 +1,5 @@
 "use client";
+import { aiResultPollInterval } from "@/lib/ai-result-polling";
 import { markdownToHtml } from "@/lib/markdown-to-html";
 import { setSessionToken, trpc } from "@/trpc/client";
 import { AICompetitorGrader_MarketMaturity } from "@/trpc/routers/ai_tool/enum.ai_tool";
@@ -6,7 +7,7 @@ import { BarChart } from "@mui/x-charts";
 import { ChevronLeft, Loader2 } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { AvatarBadgeLMSProps } from "../buttons/AvatarBadgeLMS";
 import XYMapLMS, { CompetitorList } from "../charts/XYMapLMS";
 import AICitationLMS, { SourcesArticle } from "../items/AICitationLMS";
@@ -84,7 +85,6 @@ export default function CompetitorGradingReportLMS(
   props: CompetitorGradingReportLMSProps
 ) {
   const router = useRouter();
-  const [intervalMs, setIntervalMs] = useState<number | false>(2000);
 
   useEffect(() => {
     if (props.sessionToken) {
@@ -95,18 +95,18 @@ export default function CompetitorGradingReportLMS(
   const { data } = trpc.read.ai.competitorGrading.useQuery(
     { id: props.resultId },
     {
-      refetchInterval: intervalMs,
-      enabled: !!props.sessionToken,
+      refetchInterval: aiResultPollInterval,
+      refetchIntervalInBackground: false,
+      enabled: !!props.sessionToken && !props.resultStatus,
     }
   );
   const isDoneResult = data?.result.is_done;
 
   useEffect(() => {
-    if (isDoneResult) {
+    if (isDoneResult && !props.resultStatus) {
       router.refresh();
-      queueMicrotask(() => setIntervalMs(false));
     }
-  }, [isDoneResult, router]);
+  }, [isDoneResult, props.resultStatus, router]);
 
   const industryCAGRReason = markdownToHtml(props.industryCAGRReason);
   const industryMarketMaturityReason = markdownToHtml(

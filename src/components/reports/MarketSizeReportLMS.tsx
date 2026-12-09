@@ -1,11 +1,12 @@
 "use client";
+import { aiResultPollInterval } from "@/lib/ai-result-polling";
 import { getShortRupiahCurrency } from "@/lib/currency";
 import { markdownToHtml } from "@/lib/markdown-to-html";
 import { setSessionToken, trpc } from "@/trpc/client";
 import { ChevronLeft, Loader2 } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { AvatarBadgeLMSProps } from "../buttons/AvatarBadgeLMS";
 import AICitationLMS, { SourcesArticle } from "../items/AICitationLMS";
 import BottomNavLMS from "../navigations/BottomNavLMS";
@@ -32,7 +33,6 @@ interface MarketSizeReportLMSProps extends AvatarBadgeLMSProps {
 
 export default function MarketSizeReportLMS(props: MarketSizeReportLMSProps) {
   const router = useRouter();
-  const [intervalMs, setIntervalMs] = useState<number | false>(2000);
 
   useEffect(() => {
     if (props.sessionToken) {
@@ -43,18 +43,18 @@ export default function MarketSizeReportLMS(props: MarketSizeReportLMSProps) {
   const { data } = trpc.read.ai.marketSize.useQuery(
     { id: props.resultId },
     {
-      refetchInterval: intervalMs,
-      enabled: !!props.sessionToken,
+      refetchInterval: aiResultPollInterval,
+      refetchIntervalInBackground: false,
+      enabled: !!props.sessionToken && !props.resultStatus,
     }
   );
   const isDoneResult = data?.result.is_done;
 
   useEffect(() => {
-    if (isDoneResult) {
+    if (isDoneResult && !props.resultStatus) {
       router.refresh();
-      queueMicrotask(() => setIntervalMs(false));
     }
-  }, [isDoneResult, router]);
+  }, [isDoneResult, props.resultStatus, router]);
 
   const somValue = 0.01 * props.samValue;
   const conservativeScenario = 0.7 * somValue;

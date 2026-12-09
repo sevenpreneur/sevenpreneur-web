@@ -1,15 +1,12 @@
 import { STATUS_OK } from "@/lib/status_code";
+import { getCachedInterstitial, getCachedTicker } from "@/lib/cached-reference-data";
 import { publicProcedure } from "@/trpc/init";
 import { readFailedNotFound } from "@/trpc/utils/errors";
 import { objectHasOnlyID } from "@/trpc/utils/validation";
 
 export const readAdv = {
   interstitial: publicProcedure.input(objectHasOnlyID()).query(async (opts) => {
-    const theInterstitialAd = await opts.ctx.prisma.interstitialAd.findUnique({
-      where: {
-        id: opts.input.id,
-      },
-    });
+    const theInterstitialAd = await getCachedInterstitial(opts.input.id);
     if (!theInterstitialAd) {
       throw readFailedNotFound("interstitial ad");
     }
@@ -21,11 +18,7 @@ export const readAdv = {
   }),
 
   ticker: publicProcedure.input(objectHasOnlyID()).query(async (opts) => {
-    const theTicker = await opts.ctx.prisma.ticker.findUnique({
-      where: {
-        id: opts.input.id,
-      },
-    });
+    const theTicker = await getCachedTicker(opts.input.id);
     if (!theTicker) {
       throw readFailedNotFound("ticker");
     }

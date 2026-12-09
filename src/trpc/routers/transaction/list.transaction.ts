@@ -467,7 +467,7 @@ export const listTransaction = {
             end_date: true,
             status: true,
             published_at: true,
-            learnings: { select: { id: true } },
+            _count: { select: { learnings: true } },
           },
         },
       },
@@ -490,7 +490,7 @@ export const listTransaction = {
             image_square_url: true,
             published_at: true,
             status: true,
-            videos: { select: { duration: true } },
+            _count: { select: { videos: true } },
           },
         },
       },
@@ -501,6 +501,15 @@ export const listTransaction = {
         },
       },
     });
+
+    const videoDurations = await opts.ctx.prisma.video.groupBy({
+      by: ["playlist_id"],
+      where: { playlist_id: { in: playlistList.map((entry) => entry.playlist.id) } },
+      _sum: { duration: true },
+    });
+    const durationByPlaylist = new Map(
+      videoDurations.map((entry) => [entry.playlist_id, entry._sum.duration ?? 0])
+    );
 
     const returnedComposite = [] as {
       category: "COHORT" | "PLAYLIST";
@@ -526,7 +535,7 @@ export const listTransaction = {
         image_url: entry.cohort.image,
         image_banner_url: entry.cohort.image_banner,
         image_square_url: entry.cohort.image_square,
-        total_item: entry.cohort.learnings.length,
+        total_item: entry.cohort._count.learnings,
         published_at: entry.cohort.published_at,
         cohort_start_date: entry.cohort.start_date,
         cohort_end_date: entry.cohort.end_date,
@@ -535,10 +544,7 @@ export const listTransaction = {
       });
     }
     for (const entry of playlistList) {
-      const totalDuration = entry.playlist.videos.reduce(
-        (prev, entry) => prev + entry.duration,
-        0
-      );
+      const totalDuration = durationByPlaylist.get(entry.playlist.id) ?? 0;
       returnedComposite.push({
         category: CategoryEnum.PLAYLIST,
         slug_category: "playlists",
@@ -547,7 +553,7 @@ export const listTransaction = {
         image_url: entry.playlist.image_url,
         image_banner_url: entry.playlist.image_banner_url,
         image_square_url: entry.playlist.image_square_url,
-        total_item: entry.playlist.videos.length,
+        total_item: entry.playlist._count.videos,
         published_at: entry.playlist.published_at,
         cohort_start_date: null,
         cohort_end_date: null,
