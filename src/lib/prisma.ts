@@ -1,9 +1,6 @@
 import { PrismaClient } from "@prisma/client";
 
-// Cache the client on globalThis in dev so Next/Turbopack hot reloads reuse a
-// single PrismaClient instead of spawning a new one each reload — which leaks
-// DB connections and eventually exhausts the Supabase pooler ("Can't reach
-// database server"). In production the module is evaluated once, so no cache.
+// Reuse one PrismaClient across dev hot reloads to avoid exhausting the DB pooler.
 const globalForPrisma = globalThis as unknown as {
   prisma?: PrismaClient;
 };

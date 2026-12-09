@@ -1,6 +1,5 @@
 "use client";
 import { LeadStatus } from "@/lib/app-types";
-import { supabase } from "@/lib/supabase";
 import { trpc } from "@/trpc/client";
 import { WALeadStatus, WAMode } from "@prisma/client";
 import { ListFilter, Megaphone, MessageCircle, Search } from "lucide-react";
@@ -148,32 +147,6 @@ export default function WhatsappConvsCMS(props: WhatsappConvsCMSProps) {
       mode: conv.mode,
     });
   };
-
-  // Subscribe to Realtime to keep convList updated even when no conversation is selected
-  useEffect(() => {
-    const channel = supabase
-      .channel("wa_convs_change", { config: { private: true } })
-      .on("broadcast", { event: "*" }, () => {
-        utils.list.wa.conversations.invalidate();
-      })
-      .subscribe((status, err) => {
-        if (err) {
-          console.error("Subscription error:", err);
-        } else if (status === "SUBSCRIBED") {
-          console.log("Channel subscribed");
-        } else if (status === "CHANNEL_ERROR") {
-          console.error("Channel encountered an error");
-        } else if (status === "TIMED_OUT") {
-          console.error("Subscription timed out");
-        } else if (status === "CLOSED") {
-          console.log("Channel closed");
-        }
-      });
-
-    return () => {
-      supabase.removeChannel(channel);
-    };
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Optimistically zero the unread count across all loaded pages.
   const markConvReadInCache = (convId: string) => {

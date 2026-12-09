@@ -1,6 +1,5 @@
 "use client";
 import { playNotificationSound } from "@/lib/sounds";
-import { supabase } from "@/lib/supabase";
 import { WhatsAppTypeAttachmentPairUnion } from "@/lib/whatsapp-types";
 import { trpc } from "@/trpc/client";
 import { WAMode } from "@prisma/client";
@@ -64,36 +63,6 @@ export default function WhatsappChatsCMS(props: WhatsappChatsCMSProps) {
       ),
     [data?.list]
   );
-
-  // Subscribe to Supabase Realtime for live wa_chats updates.
-  useEffect(() => {
-    const channel = supabase
-      .channel("wa_chats_change", { config: { private: true } })
-      .on("broadcast", { event: "*" }, (payload) => {
-        utils.list.wa.chats.invalidate({ conv_id: props.convId });
-
-        if (payload.event === "INSERT") {
-          utils.list.wa.conversations.invalidate();
-        }
-      })
-      .subscribe((status, err) => {
-        if (err) {
-          console.error("WA Chats Subscription error:", err);
-        } else if (status === "SUBSCRIBED") {
-          console.log("WA Chats subscribed");
-        } else if (status === "CHANNEL_ERROR") {
-          console.error("WA Chats channel encountered an error");
-        } else if (status === "TIMED_OUT") {
-          console.error("WA Chats subs timed out");
-        } else if (status === "CLOSED") {
-          console.log("WA Chats channel closed");
-        }
-      });
-
-    return () => {
-      supabase.removeChannel(channel);
-    };
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Play notification sound when a new INBOUND message arrives.
   useEffect(() => {

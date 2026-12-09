@@ -1,5 +1,4 @@
 "use client";
-import { supabase } from "@/lib/supabase";
 import { trpc } from "@/trpc/client";
 import { WAMode } from "@prisma/client";
 import {
@@ -51,30 +50,6 @@ export default function WhatsappLeadDetailsCMS(
     { enabled: !!props.sessionToken && !!props.convId }
   );
   const leadDetails = data?.conversation;
-
-  useEffect(() => {
-    if (!props.sessionToken || !props.convId) return;
-
-    const channel = supabase
-      .channel("wa_convs_change", { config: { private: true } })
-      .on("broadcast", { event: "*" }, () => {
-        utils.read.wa.conversation.invalidate({ id: props.convId });
-        utils.list.wa.conversations.invalidate();
-      })
-      .subscribe((status, err) => {
-        if (err) {
-          console.error("WA Conversation Details Subscription error:", err);
-        } else if (status === "CHANNEL_ERROR") {
-          console.error("WA Conversation Details channel encountered an error");
-        } else if (status === "TIMED_OUT") {
-          console.error("WA Conversation Details subscription timed out");
-        }
-      });
-
-    return () => {
-      supabase.removeChannel(channel);
-    };
-  }, [props.sessionToken, props.convId, utils]);
 
   // State for winning rate
   const [winningRate, setWinningRate] = useState(
